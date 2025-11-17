@@ -1,15 +1,19 @@
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
-
-
-
-
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import Layout from './components/Layout'
+import LandingPage from './pages/LandingPage'
+import ServicesPage from './pages/ServicesPage'
+import ContactPage from './pages/ContactPage'
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen flex flex-col">
-       <h1>Hello World</h1>
-      </div>
+      <Layout>
+        <Routes>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/services" element={<ServicesPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+        </Routes>
+      </Layout>
     </Router>
   )
 }
