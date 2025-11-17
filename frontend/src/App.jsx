@@ -2,6 +2,8 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
 import LandingPage from './pages/LandingPage'
 import ServicesPage from './pages/ServicesPage'
+import UniversitiesPage from './pages/UniversitiesPage'
+import AboutPage from './pages/AboutPage'
 import ContactPage from './pages/ContactPage'
 
 function App() {
@@ -11,6 +13,8 @@ function App() {
         <Routes>
           <Route path="/" element={<LandingPage />} />
           <Route path="/services" element={<ServicesPage />} />
+          <Route path="/universities" element={<UniversitiesPage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </Layout>
