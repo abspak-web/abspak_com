@@ -1,16 +1,6 @@
-import Hero from '../sections/Hero'
-import ServicesOverview from '../sections/ServicesOverview'
-import UniversityPartners from '../sections/UniversityPartners'
-import ContactCTA from '../sections/ContactCTA'
+import HomeFeature from '../features/home'
 
 export default function LandingPage() {
-  return (
-    <>
-      <Hero />
-      <ServicesOverview />
-      <UniversityPartners />
-      <ContactCTA />
-    </>
-  )
+  return <HomeFeature />
 }
 
