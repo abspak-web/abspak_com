@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import SectionHeader from '../../../components/SectionHeader'
-import { fadeInUp } from '../../../components/motionConfig'
+import { fadeInUp, viewportSettings } from '../../../components/motionConfig'
 import pillars from '../data/pillars'
 
 const MotionArticle = motion.article
@@ -22,7 +22,7 @@ export default function GuidancePillars() {
               variants={fadeInUp(0.1 * index)}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={viewportSettings}
             >
               <h3 className="text-lg font-semibold text-slate-900">{pillar.title}</h3>
               <p className="text-sm text-slate-500 mt-3 leading-relaxed">{pillar.description}</p>

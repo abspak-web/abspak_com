@@ -5,10 +5,11 @@ export default function ScrollToTop() {
   const { pathname } = useLocation()
 
   useEffect(() => {
+    // Force scroll to top immediately on route change
     window.scrollTo({
       top: 0,
       left: 0,
-      behavior: 'instant', // or 'smooth' if you prefer smooth scrolling
+      behavior: 'instant',
     })
   }, [pathname])
 

@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { fadeInUp } from './motionConfig'
 
@@ -101,12 +100,12 @@ export default function Footer() {
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.to}>
-                  <Link
-                    to={link.to}
+                  <a
+                    href={link.to}
                     className="text-slate-300 hover:text-primary transition text-sm"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -124,12 +123,12 @@ export default function Footer() {
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service.label}>
-                  <Link
-                    to={service.to}
+                  <a
+                    href={service.to}
                     className="text-slate-300 hover:text-primary transition text-sm"
                   >
                     {service.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -184,12 +183,12 @@ export default function Footer() {
         >
           <p>© {new Date().getFullYear()} ABS Education Consultants. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link to="/about" className="hover:text-primary transition">
+            <a href="/about" className="hover:text-primary transition">
               Privacy Policy
-            </Link>
-            <Link to="/about" className="hover:text-primary transition">
+            </a>
+            <a href="/about" className="hover:text-primary transition">
               Terms of Service
-            </Link>
+            </a>
           </div>
         </motion.div>
       </div>

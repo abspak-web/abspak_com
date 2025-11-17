@@ -1,11 +1,15 @@
 import { useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import { universityCategories } from '../data/universityDetails'
 
 export default function UniversityFilters({ activeFilter, onFilterChange, searchQuery, onSearchChange }) {
+  const location = useLocation()
+  
   return (
     <motion.section
+      key={location.pathname}
       className="py-8 bg-white border-b border-slate-200"
       variants={fadeInUp()}
       initial="hidden"

@@ -1,33 +1,38 @@
 import { motion } from 'framer-motion'
-import { fadeInUp } from '../../../components/motionConfig'
+import { fadeInUp, viewportSettings } from '../../../components/motionConfig'
 
 export default function UniversityCard({ university, index }) {
   const badgeColors = {
-    Popular: 'bg-green-500',
-    'Fast-track': 'bg-blue-500',
-    Scholarships: 'bg-purple-500',
-    Value: 'bg-orange-500',
-    Support: 'bg-teal-500',
-    Unique: 'bg-pink-500',
-    Elite: 'bg-primary',
-    Flexible: 'bg-secondary',
+    Popular: 'bg-gradient-to-r from-green-500 to-emerald-600 text-white shadow-lg shadow-green-500/30',
+    'Fast-track': 'bg-gradient-to-r from-blue-500 to-cyan-600 text-white shadow-lg shadow-blue-500/30',
+    Scholarships: 'bg-gradient-to-r from-purple-500 to-violet-600 text-white shadow-lg shadow-purple-500/30',
+    Value: 'bg-gradient-to-r from-orange-500 to-amber-600 text-white shadow-lg shadow-orange-500/30',
+    Support: 'bg-gradient-to-r from-teal-500 to-cyan-600 text-white shadow-lg shadow-teal-500/30',
+    Unique: 'bg-gradient-to-r from-pink-500 to-rose-600 text-white shadow-lg shadow-pink-500/30',
+    Elite: 'bg-gradient-to-r from-primary to-primary/90 text-white shadow-lg shadow-primary/30',
+    Flexible: 'bg-gradient-to-r from-secondary to-secondary/90 text-white shadow-lg shadow-secondary/30',
   }
+
+  // First 6 items (top 2 rows) should animate immediately, rest use scroll trigger
+  const shouldAnimateImmediately = index < 6
 
   return (
     <motion.div
       className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-lg transition hover:-translate-y-1"
       variants={fadeInUp(0.05 * index)}
       initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.1 }}
+      {...(shouldAnimateImmediately
+        ? { animate: "visible" }
+        : { whileInView: "visible", viewport: viewportSettings }
+      )}
     >
       <div className="space-y-4">
         <div className="flex items-start justify-between">
           <div className="flex-1">
-            <div className="flex items-center gap-3 mb-2">
+            <div className="flex items-center gap-3 mb-2 flex-wrap">
               <h3 className="text-xl font-semibold text-slate-900">{university.name}</h3>
               {university.badge && (
-                <span className={`${badgeColors[university.badge] || 'bg-primary'} text-white text-xs px-2 py-1 rounded-full`}>
+                <span className={`${badgeColors[university.badge] || 'bg-gradient-to-r from-primary to-primary/90 text-white shadow-lg'} text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide`}>
                   {university.badge}
                 </span>
               )}

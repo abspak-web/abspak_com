@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import SectionHeader from '../../../components/SectionHeader'
-import { fadeInUp } from '../../../components/motionConfig'
+import { fadeInUp, viewportSettings } from '../../../components/motionConfig'
 import services from '../../../data/services'
 
 const MotionArticle = motion.article
@@ -22,7 +22,7 @@ export default function ServicesStrip() {
               variants={fadeInUp(0.1 * index)}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={viewportSettings}
             >
               <span className="text-xs font-semibold uppercase tracking-[0.3em] text-primary">
                 {String(index + 1).padStart(2, '0')}

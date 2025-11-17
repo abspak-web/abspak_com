@@ -24,3 +24,18 @@ export const scaleIn = (delay = 0) => ({
   },
 })
 
+// Viewport settings for scroll-triggered animations
+// Triggers when element is 5% visible or 200px before entering viewport
+export const viewportSettings = {
+  once: true,
+  amount: 0.05, // Trigger when only 5% is visible
+  margin: '0px 0px -200px 0px', // Trigger 200px before element enters viewport
+}
+
+// For elements that should animate immediately if already in viewport
+export const viewportSettingsImmediate = {
+  once: true,
+  amount: 0, // Trigger immediately when any part is visible
+  margin: '0px 0px -300px 0px', // Very aggressive - trigger 300px before
+}
+

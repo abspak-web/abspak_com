@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react'
+import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import UniversityFilters from './UniversityFilters'
@@ -6,6 +7,7 @@ import UniversityCard from './UniversityCard'
 import { universityDetails } from '../data/universityDetails'
 
 export default function UniversitiesGrid() {
+  const location = useLocation()
   const [activeFilter, setActiveFilter] = useState('all')
   const [searchQuery, setSearchQuery] = useState('')
 
@@ -68,17 +70,12 @@ export default function UniversitiesGrid() {
           </motion.div>
         ) : (
           <>
-            <motion.div
-              className="text-sm text-slate-600"
-              variants={fadeInUp()}
-              initial="hidden"
-              animate="visible"
-            >
+            <div className="text-sm text-slate-600">
               Showing {filteredUniversities.length} {filteredUniversities.length === 1 ? 'university' : 'universities'}
-            </motion.div>
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            </div>
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3" key={location.pathname}>
               {filteredUniversities.map((university, index) => (
-                <UniversityCard key={university.name} university={university} index={index} />
+                <UniversityCard key={`${university.name}-${location.pathname}`} university={university} index={index} />
               ))}
             </div>
           </>

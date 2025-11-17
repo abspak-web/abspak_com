@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import SectionHeader from '../../../components/SectionHeader'
-import { fadeInUp } from '../../../components/motionConfig'
+import { fadeInUp, viewportSettings } from '../../../components/motionConfig'
 import highlights from '../data/highlights'
 
 const MotionDiv = motion.div
@@ -22,7 +22,7 @@ export default function Highlights() {
               variants={fadeInUp(0.1 * index)}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={viewportSettings}
             >
               <p className="text-sm uppercase tracking-[0.3em] text-primary">{item.stat}</p>
               <h3 className="text-xl font-semibold text-slate-900 mt-3">{item.title}</h3>

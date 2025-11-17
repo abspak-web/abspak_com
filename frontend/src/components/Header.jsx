@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const navItems = [
@@ -12,6 +12,7 @@ const navItems = [
 ]
 
 export default function Header() {
+  const location = useLocation()
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
@@ -33,28 +34,29 @@ export default function Header() {
     >
       <div className="max-w-6xl mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <Link
-            to="/"
+          <a
+            href="/"
             className="text-xl font-semibold text-primary hover:opacity-80 transition"
           >
             ABS Education
-          </Link>
+          </a>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex gap-6 text-sm font-medium">
-            {navItems.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  `hover:text-primary transition ${
+            {navItems.map((item) => {
+              const isActive = location.pathname === item.to
+              return (
+                <a
+                  key={item.to}
+                  href={item.to}
+                  className={`hover:text-primary transition ${
                     isActive ? 'text-primary font-semibold' : 'text-slate-600'
-                  }`
-                }
-              >
-                {item.label}
-              </NavLink>
-            ))}
+                  }`}
+                >
+                  {item.label}
+                </a>
+              )
+            })}
           </nav>
 
           {/* Mobile Menu Button */}
@@ -90,22 +92,23 @@ export default function Header() {
               exit={{ opacity: 0, height: 0 }}
               className="md:hidden mt-4 pb-4 space-y-2"
             >
-              {navItems.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className={({ isActive }) =>
-                    `block px-4 py-2 rounded-lg transition ${
+              {navItems.map((item) => {
+                const isActive = location.pathname === item.to
+                return (
+                  <a
+                    key={item.to}
+                    href={item.to}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className={`block px-4 py-2 rounded-lg transition ${
                       isActive
                         ? 'bg-primary text-white font-semibold'
                         : 'text-slate-600 hover:bg-slate-100'
-                    }`
-                  }
-                >
-                  {item.label}
-                </NavLink>
-              ))}
+                    }`}
+                  >
+                    {item.label}
+                  </a>
+                )
+              })}
             </motion.nav>
           )}
         </AnimatePresence>
