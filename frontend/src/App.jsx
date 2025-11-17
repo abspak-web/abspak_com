@@ -1,5 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
+import ScrollToTop from './components/ScrollToTop'
 import LandingPage from './pages/LandingPage'
 import ServicesPage from './pages/ServicesPage'
 import UniversitiesPage from './pages/UniversitiesPage'
@@ -10,6 +11,7 @@ import ContactPage from './pages/ContactPage'
 function App() {
   return (
     <Router>
+      <ScrollToTop />
       <Layout>
         <Routes>
           <Route path="/" element={<LandingPage />} />
