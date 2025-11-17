@@ -31,20 +31,23 @@ export default function Hero() {
           </div>
         </div>
         <div className="bg-white/10 rounded-2xl p-6 space-y-4 backdrop-blur">
-          <h2 className="text-xl font-semibold">Future expansion</h2>
+          <h2 className="text-xl font-semibold">UK intake radar</h2>
           <p className="text-slate-100">
-            UK focus today. US, Germany, and Europe pathways coming soon.
+            Choose your intake—our team handles every CAS, visa, and pre-departure step with you.
           </p>
           <div className="grid grid-cols-2 gap-3 text-sm">
-            {['United Kingdom', 'United States', 'Germany', 'Europe'].map((region) => (
+            {[
+              { label: 'Autumn 2025', status: 'Open now' },
+              { label: 'Spring 2026', status: 'Bookings open' },
+              { label: 'Fast track', status: 'Limited seats' },
+              { label: 'Graduate Route', status: 'Career planning' },
+            ].map((option) => (
               <div
-                key={region}
+                key={option.label}
                 className="bg-white/5 rounded-lg px-4 py-3 border border-white/10"
               >
-                <p className="font-semibold">{region}</p>
-                <p className="text-slate-200 text-xs">
-                  {region === 'United Kingdom' ? 'Open' : 'Coming soon'}
-                </p>
+                <p className="font-semibold">{option.label}</p>
+                <p className="text-slate-200 text-xs">{option.status}</p>
               </div>
             ))}
           </div>

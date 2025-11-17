@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: 'Can ABS assist once I arrive on campus?',
     answer:
-      'Our counselors remain available for accommodation tips, compliance reminders, and post-study work pathway guidance.',
+      'Our counselors remain available for accommodation tips, compliance reminders, and Graduate Route guidance after arrival.',
   },
 ]
 
