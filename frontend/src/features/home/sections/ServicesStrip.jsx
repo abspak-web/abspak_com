@@ -1,28 +1,37 @@
+import { motion } from 'framer-motion'
+import SectionHeader from '../../../components/SectionHeader'
+import { fadeInUp } from '../../../components/motionConfig'
 import services from '../../../data/services'
+
+const MotionArticle = motion.article
 
 export default function ServicesStrip() {
   return (
     <section className="py-16 bg-slate-50">
       <div className="max-w-6xl mx-auto px-4 space-y-10">
-        <header className="text-center space-y-3">
-          <p className="text-sm uppercase tracking-[0.3em] text-primary">Our Services</p>
-          <h2 className="text-3xl font-semibold text-slate-900">
-            Built for every milestone in your study abroad plan
-          </h2>
-        </header>
+        <SectionHeader
+          eyebrow="Our services"
+          title="Built for every milestone in your study abroad plan"
+          subtitle="Counseling that stretches from discovery calls all the way to post-arrival career guidance."
+        />
         <div className="grid gap-6 md:grid-cols-3">
-          {services.map((service) => (
-            <article
+          {services.map((service, index) => (
+            <MotionArticle
               key={service.title}
               className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition duration-300"
+              variants={fadeInUp(0.1 * index)}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-primary">
-                {service.title}
-              </p>
+              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-primary">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <h3 className="text-lg font-semibold text-slate-900 mt-2">{service.title}</h3>
               <p className="text-slate-600 text-sm mt-3 leading-relaxed">
                 {service.description}
               </p>
-            </article>
+            </MotionArticle>
           ))}
         </div>
       </div>

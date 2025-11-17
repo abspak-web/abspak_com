@@ -2,17 +2,17 @@ export const services = [
   {
     title: 'Student Counseling',
     description:
-      'Personalized guidance on university selection, course alignment, and application preparation tailored to your academic goals.',
+      'Shortlist UK universities, pathway programs, and scholarships that match your grades, finances, and desired cities.',
   },
   {
     title: 'Visa Application',
     description:
-      'End-to-end support for UK study visa documentation, interview preparation, and compliance with the latest regulations.',
+      'CAS prep, credibility interview coaching, and Tier 4 visa filing with airtight financial documentation.',
   },
   {
     title: 'Career Advice',
     description:
-      'Career pathway planning, internship guidance, and employability coaching to help you thrive during and after studies.',
+      'Graduate Route game-plan, internship scouting, and employability coaching tailored to UK industries.',
   },
 ]
 

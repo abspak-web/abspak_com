@@ -1,7 +1,7 @@
 export const journeySteps = [
   {
     title: 'Profile Discovery',
-    description: 'Assess academic background, goals, budget, and preferred destinations.',
+    description: 'Assess academics, finances, and preferred UK cities/campuses.',
   },
   {
     title: 'University Shortlist',
@@ -9,11 +9,11 @@ export const journeySteps = [
   },
   {
     title: 'Application Crafting',
-    description: 'SOP guidance, document review, and submission checklists.',
+    description: 'SOP guidance, agent portals, UCAS, and direct submissions reviewed line-by-line.',
   },
   {
     title: 'Offer & Decision',
-    description: 'Track offers, compare choices, and finalize enrollment plans.',
+    description: 'Track offers, compare scholarship terms, and finalize CAS deposit plans.',
   },
   {
     title: 'Visa & Compliance',
@@ -21,7 +21,7 @@ export const journeySteps = [
   },
   {
     title: 'Pre-departure & Career',
-    description: 'Accommodation tips, arrival support, and career counseling.',
+    description: 'Accommodation tips, arrival support, and Graduate Route career planning.',
   },
 ]
 

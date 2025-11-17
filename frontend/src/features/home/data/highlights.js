@@ -10,9 +10,9 @@ export const highlights = [
     stat: '450+ students',
   },
   {
-    title: 'Global expansion',
-    description: 'US, Germany, and Europe intakes launching soon with dedicated advisors.',
-    stat: '3 new regions',
+    title: 'PSW Playbooks',
+    description: 'Career-aligned guidance for Graduate Route, internships, and city placement.',
+    stat: '100% PSW',
   },
 ]
 
