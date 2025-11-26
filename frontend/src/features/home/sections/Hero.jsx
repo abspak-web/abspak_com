@@ -1,134 +1,152 @@
 import { motion } from 'framer-motion'
-import { fadeInUp, scaleIn } from '../../../components/motionConfig'
+import { fadeInUp } from '../../../components/motionConfig'
+import landmarksImage from '../../../assets/imgs/1.jpeg'
 
 const MotionDiv = motion.div
-const MotionAnchor = motion.a
 
-const stats = [
-  { label: 'Visa approvals', value: '98%' },
-  { label: 'Students guided', value: '450+' },
-  { label: 'UK partners', value: '10+' },
-]
-
-const intakes = [
-  { label: 'Autumn 2025', detail: 'Priority CAS slots – applications closing soon', tag: 'Open' },
-  { label: 'Spring 2026', detail: 'Interview coaching + offer fast-tracks', tag: 'Hot' },
-  { label: 'Fast-track', detail: 'Same-year transfers & pre-masters pathways', tag: 'Limited' },
-]
-
-const ctaLinks = [
-  {
-    label: 'Book UK counseling',
-    href: '/contact',
-    variant: 'solid',
-  },
-  {
-    label: 'WhatsApp hotline',
-    href: 'https://wa.me/923001234567',
-    variant: 'ghost',
-    external: true,
-  },
+const universities = [
+  { name: 'University of East Anglia', short: 'UEA' },
+  { name: 'University of East London', short: 'UEL' },
+  { name: 'Ulster University', locations: 'London, Birmingham, Manchester' },
+  { name: 'University of Gloucestershire', locations: 'Cheltenham & Gloucester' },
+  { name: 'Teesside University', short: 'TU' },
+  { name: 'Glasgow Caledonian University', short: 'GCU' },
+  { name: 'University of Sunderland', short: 'US' },
+  { name: 'Northumbria University', locations: 'Newcastle' },
+  { name: "Queen's University Belfast", short: 'QUB' },
 ]
 
 export default function HomeHero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-primary via-primary to-slate-900 text-white">
-      <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle,_#3AB9CE_1px,_transparent_1px)] bg-[size:22px_22px]" />
-      <div className="absolute -top-10 right-10 h-64 w-64 bg-sky-300/40 blur-[140px]" />
-      <div className="absolute -bottom-10 left-0 h-56 w-56 bg-slate-900/50 blur-[160px]" />
+    <section className="relative overflow-hidden bg-gray-100">
+      {/* Background pattern */}
+      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle,_#d1d5db_1px,_transparent_1px)] bg-[size:20px_20px]" />
+      
+      {/* Bottom green field effect */}
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-green-500/20 to-transparent" />
 
-      <div className="relative max-w-6xl mx-auto px-4 py-20 grid gap-12 lg:grid-cols-2 items-center">
-        <MotionDiv
-          className="space-y-8"
-          variants={fadeInUp()}
-          initial="hidden"
-          animate="visible"
-        >
-          <div className="inline-flex items-center gap-3 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-xs uppercase tracking-[0.4em]">
-            <span className="text-sky-200">ABS Education</span>
-            <span className="h-1.5 w-1.5 rounded-full bg-sky-300" />
-            <span className="text-white">UK only</span>
-          </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight">
-            The UK study-abroad partner that obsesses over every milestone.
-          </h1>
-          <p className="text-lg text-slate-100">
-            We live inside UK admissions—CAS statements, credibility interviews, PSW plans, and
-            every tiny compliance detail that keeps offers and visas on track.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            {ctaLinks.map((link, index) => (
-              <MotionAnchor
-                key={link.label}
-                href={link.href}
-                className={`font-semibold px-6 py-3 rounded-xl shadow-lg transition ${
-                  link.variant === 'solid'
-                    ? 'bg-white text-primary hover:-translate-y-0.5'
-                    : 'border border-white text-white hover:bg-white/10'
-                }`}
-                target={link.external ? '_blank' : undefined}
-                rel={link.external ? 'noreferrer' : undefined}
-                variants={fadeInUp(0.1 * (index + 1))}
-                initial="hidden"
-                animate="visible"
+      <div className="relative max-w-7xl mx-auto px-4 py-12 lg:py-16">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+          {/* Left Side - Landmarks Collage */}
+          <MotionDiv
+            className="relative"
+            variants={fadeInUp()}
+            initial="hidden"
+            animate="visible"
+          >
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <img
+                src={landmarksImage}
+                alt="International landmarks collage"
+                className="w-full h-auto object-cover"
+              />
+              {/* Carousel navigation arrows */}
+              <button
+                className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition"
+                aria-label="Previous slide"
               >
-                {link.label}
-              </MotionAnchor>
-            ))}
-          </div>
-
-          <div className="grid grid-cols-3 gap-4 pt-6">
-            {stats.map((stat, index) => (
-              <MotionDiv
-                key={stat.label}
-                className="bg-white/10 border border-white/10 rounded-2xl px-4 py-5 text-center"
-                variants={scaleIn(0.1 * index)}
-                initial="hidden"
-                animate="visible"
+                <svg
+                  className="w-5 h-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M15 19l-7-7 7-7"
+                  />
+                </svg>
+              </button>
+              <button
+                className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition"
+                aria-label="Next slide"
               >
-                <p className="text-3xl font-semibold text-white">{stat.value}</p>
-                <p className="text-xs uppercase tracking-[0.3em] text-sky-200">{stat.label}</p>
-              </MotionDiv>
-            ))}
-          </div>
-        </MotionDiv>
+                <svg
+                  className="w-5 h-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
+              </button>
+            </div>
+          </MotionDiv>
 
-        <MotionDiv
-          className="bg-white/10 rounded-3xl p-8 backdrop-blur space-y-6 border border-white/20 shadow-2xl"
-          variants={fadeInUp(0.2)}
-          initial="hidden"
-          animate="visible"
-        >
-          <div className="space-y-2">
-            <p className="text-sm uppercase tracking-[0.4em] text-sky-200">UK intake radar</p>
-            <h2 className="text-2xl font-semibold">Where we’re placing students right now</h2>
-            <p className="text-slate-100 text-sm">
-              Pick your intake—our counselors run the CAS timelines, visa prep, and arrival playbooks
-              with you.
-            </p>
-          </div>
-          <div className="space-y-3">
-            {intakes.map((item) => (
-              <div
-                key={item.label}
-                className="bg-white/5 border border-white/10 rounded-2xl px-4 py-3 flex justify-between items-center"
-              >
-                <div>
-                  <p className="font-semibold">{item.label}</p>
-                  <p className="text-sm text-slate-200">{item.detail}</p>
-                </div>
-                <span className="text-xs uppercase tracking-wide px-3 py-1 rounded-full bg-white/10">
-                  {item.tag}
-                </span>
+          {/* Right Side - Intake Text and University Logos */}
+          <MotionDiv
+            className="space-y-6"
+            variants={fadeInUp(0.2)}
+            initial="hidden"
+            animate="visible"
+          >
+            {/* Airplane graphic with dashed line */}
+            <div className="relative">
+              <div className="absolute -left-8 top-0">
+                <svg
+                  className="w-12 h-12 text-yellow-400"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                </svg>
               </div>
-            ))}
-          </div>
-          <div className="rounded-2xl bg-white/5 border border-white/10 px-4 py-4 text-sm text-slate-200">
-            <p className="font-semibold text-white">Need an instant callback?</p>
-            <p>Drop “UK intake radar” on WhatsApp and we’ll send the exact next steps + checklist.</p>
-          </div>
-        </MotionDiv>
+              <div className="absolute -left-4 top-6 w-16 border-t-2 border-dashed border-yellow-400" />
+            </div>
+
+            {/* Main Intake Text */}
+            <div className="relative">
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
+                <span className="bg-gradient-to-r from-[#3AB9CE] to-[#163F58] bg-clip-text text-transparent">
+                  JANUARY 2026
+                </span>
+                <br />
+                <span className="bg-gradient-to-r from-[#3AB9CE] to-[#163F58] bg-clip-text text-transparent">
+                  INTAKE
+                </span>
+              </h1>
+              
+              {/* White airplane graphic */}
+              <div className="absolute right-0 top-1/2 -translate-y-1/2">
+                <svg
+                  className="w-16 h-16 md:w-20 md:h-20 text-white opacity-80"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                </svg>
+              </div>
+            </div>
+
+            {/* University Logos Container */}
+            <div className="bg-white rounded-xl p-6 shadow-lg border border-gray-200">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                {universities.map((uni, index) => (
+                  <div
+                    key={index}
+                    className="flex flex-col items-center justify-center p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition"
+                  >
+                    <div className="text-xs font-semibold text-primary text-center">
+                      {uni.short || uni.name.split(' ')[0]}
+                    </div>
+                    {uni.locations && (
+                      <div className="text-[10px] text-gray-500 text-center mt-1">
+                        {uni.locations}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </MotionDiv>
+        </div>
       </div>
     </section>
   )
