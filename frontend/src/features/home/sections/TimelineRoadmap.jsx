@@ -7,8 +7,16 @@ const MotionArticle = motion.article
 
 export default function TimelineRoadmap() {
   return (
-    <section className="py-16 bg-white">
-      <div className="max-w-6xl mx-auto px-4 space-y-10">
+    <section className="py-16 bg-white relative overflow-hidden">
+      {/* Background Image from Unsplash - Planning/timeline */}
+      <div className="absolute inset-0 opacity-5">
+        <img
+          src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&q=80"
+          alt="Planning and timeline"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Roadmap"
           title="Month-by-month plan for UK intakes"

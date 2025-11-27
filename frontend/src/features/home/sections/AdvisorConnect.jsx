@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
+import conferenceImage from '../../../assets/imgs/landscapes/sir-zafra-in-conference.png'
 
 const MotionAnchor = motion.a
 
@@ -26,8 +27,18 @@ const channels = [
 
 export default function AdvisorConnect() {
   return (
-    <section className="py-16 bg-gradient-to-br from-slate-900 via-primary to-slate-900 text-white">
-      <div className="max-w-5xl mx-auto px-4 space-y-8">
+    <section className="py-16 bg-gradient-to-br from-slate-900 via-primary to-slate-900 text-white relative overflow-hidden">
+      {/* Background Image - More Prominent */}
+      <div className="absolute inset-0 opacity-50">
+        <img
+          src={conferenceImage}
+          alt="Conference"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-900/70 via-primary/60 to-slate-900/70"></div>
+      
+      <div className="relative max-w-5xl mx-auto px-4 space-y-8">
         <motion.header
           className="space-y-3 text-center"
           variants={fadeInUp()}

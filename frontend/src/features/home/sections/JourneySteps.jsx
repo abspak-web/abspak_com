@@ -7,8 +7,16 @@ const MotionArticle = motion.article
 
 export default function JourneySteps() {
   return (
-    <section className="py-16 bg-white">
-      <div className="max-w-6xl mx-auto px-4 space-y-10">
+    <section className="py-16 bg-white relative overflow-hidden">
+      {/* Background Image from Unsplash - Student journey/graduation */}
+      <div className="absolute inset-0 opacity-6">
+        <img
+          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&q=80"
+          alt="Student journey"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Student journey"
           title="Every phase mapped with clarity and accountability"

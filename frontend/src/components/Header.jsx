@@ -4,13 +4,13 @@ import { motion, AnimatePresence } from 'framer-motion'
 import logo from '../assets/imgs/logo.png'
 
 const navItems = [
-  { to: '/', label: 'Company', hasDropdown: true },
-  { to: '/services', label: 'Study Destinations', hasDropdown: true },
-  { to: '/universities', label: 'Study Worldwide', hasDropdown: true },
-  { to: '/about', label: 'Branches', hasDropdown: true },
-  { to: '/services', label: 'Our Services', hasDropdown: true },
-  { to: '/resources', label: 'Blogs', hasDropdown: true },
-  { to: '/contact', label: 'Contact Us', hasDropdown: true },
+  { to: '#highlights', label: 'Company', sectionId: 'highlights', hasDropdown: false },
+  { to: '#uk-advantage', label: 'Study Destinations', sectionId: 'uk-advantage', hasDropdown: false },
+  { to: '#universities', label: 'Study Worldwide', sectionId: 'universities', hasDropdown: false },
+  { to: '#guidance', label: 'Branches', sectionId: 'guidance', hasDropdown: false },
+  { to: '#services', label: 'Our Services', sectionId: 'services', hasDropdown: false },
+  { to: '#resources', label: 'Blogs', sectionId: 'resources', hasDropdown: false },
+  { to: '#contact', label: 'Contact Us', sectionId: 'contact', hasDropdown: false },
 ]
 
 const socialLinks = [
@@ -27,6 +27,8 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [openDropdown, setOpenDropdown] = useState(null)
 
+  const [activeSection, setActiveSection] = useState('')
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20)
@@ -34,6 +36,60 @@ export default function Header() {
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
+
+  // Handle hash navigation on page load
+  useEffect(() => {
+    if (location.pathname === '/' && window.location.hash) {
+      const hash = window.location.hash.substring(1)
+      setTimeout(() => {
+        const element = document.getElementById(hash)
+        if (element) {
+          const headerOffset = 100
+          const elementPosition = element.getBoundingClientRect().top
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          })
+          setActiveSection(`#${hash}`)
+        }
+      }, 100)
+    }
+  }, [location.pathname])
+
+  const scrollToSection = (sectionId, preventDefault = true, e = null) => {
+    if (e && preventDefault) {
+      e.preventDefault()
+    }
+    
+    // If not on home page, navigate to home first
+    if (location.pathname !== '/') {
+      window.location.href = `/#${sectionId}`
+      return
+    }
+
+    // Scroll to section on home page
+    const element = document.getElementById(sectionId)
+    if (element) {
+      const headerOffset = 100 // Account for sticky header
+      const elementPosition = element.getBoundingClientRect().top
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      })
+      
+      // Update active section
+      setActiveSection(`#${sectionId}`)
+      
+      // Update URL hash without scrolling
+      window.history.pushState(null, '', `#${sectionId}`)
+      
+      // Close mobile menu if open
+      setIsMobileMenuOpen(false)
+    }
+  }
 
   return (
     <header className="sticky top-0 z-50">
@@ -102,7 +158,18 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-center justify-between py-3">
             {/* Logo */}
-            <a href="/" className="flex items-center gap-3">
+            <a 
+              href="/" 
+              className="flex items-center gap-3"
+              onClick={(e) => {
+                if (location.pathname === '/') {
+                  e.preventDefault()
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                  setActiveSection('')
+                  window.history.pushState(null, '', '/')
+                }
+              }}
+            >
               <img
                 src={logo}
                 alt="ABS Education Consultants"
@@ -113,54 +180,18 @@ export default function Header() {
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-1">
               {navItems.map((item) => (
-                <div
+                <a
                   key={item.to}
-                  className="relative group"
-                  onMouseEnter={() => item.hasDropdown && setOpenDropdown(item.label)}
-                  onMouseLeave={() => setOpenDropdown(null)}
+                  href={item.to}
+                  onClick={(e) => scrollToSection(item.sectionId, true, e)}
+                  className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${
+                    location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to)
+                      ? 'text-primary'
+                      : 'text-slate-700 hover:text-primary'
+                  }`}
                 >
-                  <a
-                    href={item.to}
-                    className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${
-                      location.pathname === item.to
-                        ? 'text-primary'
-                        : 'text-slate-700 hover:text-primary'
-                    }`}
-                  >
-                    {item.label}
-                    {item.hasDropdown && (
-                      <svg
-                        className="w-4 h-4"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M19 9l-7 7-7-7"
-                        />
-                      </svg>
-                    )}
-                  </a>
-                  {item.hasDropdown && openDropdown === item.label && (
-                    <div className="absolute top-full left-0 mt-1 w-48 bg-white rounded-lg shadow-lg border border-slate-200 py-2">
-                      <a
-                        href="#"
-                        className="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-primary"
-                      >
-                        Submenu Item 1
-                      </a>
-                      <a
-                        href="#"
-                        className="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-primary"
-                      >
-                        Submenu Item 2
-                      </a>
-                    </div>
-                  )}
-                </div>
+                  {item.label}
+                </a>
               ))}
             </nav>
 
@@ -198,12 +229,12 @@ export default function Header() {
                 className="lg:hidden pb-4 space-y-1"
               >
                 {navItems.map((item) => {
-                  const isActive = location.pathname === item.to
+                  const isActive = location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to)
                   return (
                     <a
                       key={item.to}
                       href={item.to}
-                      onClick={() => setIsMobileMenuOpen(false)}
+                      onClick={(e) => scrollToSection(item.sectionId, true, e)}
                       className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${
                         isActive
                           ? 'bg-primary text-white font-semibold'
@@ -211,21 +242,6 @@ export default function Header() {
                       }`}
                     >
                       {item.label}
-                      {item.hasDropdown && (
-                        <svg
-                          className="w-4 h-4"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M19 9l-7 7-7-7"
-                          />
-                        </svg>
-                      )}
                     </a>
                   )
                 })}

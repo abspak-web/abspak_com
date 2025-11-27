@@ -13,8 +13,17 @@ const clusters = [
 
 export default function PartnerNetwork() {
   return (
-    <section className="py-16 bg-slate-50">
-      <div className="max-w-6xl mx-auto px-4 space-y-10">
+    <section className="py-16 bg-slate-50 relative overflow-hidden">
+      {/* Background Image from Unsplash - University campus */}
+      <div className="absolute inset-0 opacity-10">
+        <img
+          src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1920&q=80"
+          alt="University campus"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="absolute inset-0 bg-slate-50/90"></div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Partner network"
           title="Preferred pathways to leading UK universities"

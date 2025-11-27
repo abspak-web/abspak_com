@@ -2,13 +2,23 @@ import { motion } from 'framer-motion'
 import SectionHeader from '../../../components/SectionHeader'
 import { fadeInUp } from '../../../components/motionConfig'
 import successMetrics from '../data/stats'
+import ceoImage from '../../../assets/imgs/landscapes/sir-zafar-ceo-with-high-class-people-landscape.png'
 
 const MotionArticle = motion.article
 
 export default function SuccessMetrics() {
   return (
     <section className="py-16 bg-primary text-white relative overflow-hidden">
+      {/* Background Image - More Prominent */}
+      <div className="absolute inset-0 opacity-45">
+        <img
+          src={ceoImage}
+          alt="CEO with high class people"
+          className="w-full h-full object-cover"
+        />
+      </div>
       <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle,_rgba(255,255,255,0.4)_1px,_transparent_1px)] bg-[size:28px_28px]" />
+      <div className="absolute inset-0 bg-primary/60"></div>
       <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Impact in numbers"

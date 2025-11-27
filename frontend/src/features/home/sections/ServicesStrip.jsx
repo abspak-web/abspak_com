@@ -7,8 +7,17 @@ const MotionArticle = motion.article
 
 export default function ServicesStrip() {
   return (
-    <section className="py-16 bg-slate-50">
-      <div className="max-w-6xl mx-auto px-4 space-y-10">
+    <section className="py-16 bg-slate-50 relative overflow-hidden">
+      {/* Background Image from Unsplash - Education services */}
+      <div className="absolute inset-0 opacity-8">
+        <img
+          src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1920&q=80"
+          alt="Education services"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="absolute inset-0 bg-slate-50/92"></div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Our services"
           title="Built for every milestone in your study abroad plan"

@@ -7,8 +7,17 @@ const MotionArticle = motion.article
 
 export default function GuidancePillars() {
   return (
-    <section className="py-16 bg-slate-50">
-      <div className="max-w-6xl mx-auto px-4 space-y-10">
+    <section className="py-16 bg-slate-50 relative overflow-hidden">
+      {/* Background Image from Unsplash - Professional consultation */}
+      <div className="absolute inset-0 opacity-8">
+        <img
+          src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80"
+          alt="Professional consultation"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="absolute inset-0 bg-slate-50/95"></div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="Consultant edge"
           title="What ABS counselors obsess over"
