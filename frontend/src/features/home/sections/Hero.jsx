@@ -1,10 +1,9 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import image1 from '../../../assets/imgs/1.jpeg'
 import image2 from '../../../assets/imgs/2.jpeg'
 import image3 from '../../../assets/imgs/3.jpeg'
 
-const heroImages = [image1, image2, image3]
+const heroImages = [ image2, image3]
 
 export default function HomeHero() {
   const [currentSlide, setCurrentSlide] = useState(0)
