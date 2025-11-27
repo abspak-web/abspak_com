@@ -6,6 +6,7 @@ import JourneySteps from './sections/JourneySteps'
 import PartnerNetwork from './sections/PartnerNetwork'
 import ResourceShowcase from './sections/ResourceShowcase'
 import Testimonials from './sections/Testimonials'
+import IELTSTestimonials from './sections/IELTSTestimonials'
 import FaqPreview from './sections/FaqPreview'
 import GuidancePillars from './sections/GuidancePillars'
 import CaseShowcase from './sections/CaseShowcase'
@@ -34,6 +35,7 @@ export default function HomeFeature() {
       <CaseShowcase />
       <ResourceShowcase />
       <Testimonials />
+      <IELTSTestimonials />
       <FaqPreview />
       <AdvisorConnect />
       <NewsletterCTA />
