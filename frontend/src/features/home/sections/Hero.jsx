@@ -39,7 +39,7 @@ export default function HomeHero() {
   }
 
   return (
-    <section className="relative overflow-hidden w-full min-h-[600px] lg:min-h-[700px]">
+    <section className="relative overflow-hidden w-full min-h-[400px] lg:min-h-[450px]">
       {/* Full-width Image Slider */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -48,7 +48,7 @@ export default function HomeHero() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className="relative w-full h-[600px] lg:h-[700px]"
+          className="relative w-full h-[400px] lg:h-[450px]"
         >
           <img
             src={heroImages[currentSlide]}

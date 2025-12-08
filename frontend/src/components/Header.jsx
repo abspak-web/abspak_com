@@ -6,19 +6,18 @@ import logo from '../assets/imgs/logo.png'
 const navItems = [
   { to: '#highlights', label: 'Company', sectionId: 'highlights', hasDropdown: false },
   { to: '#uk-advantage', label: 'Study Destinations', sectionId: 'uk-advantage', hasDropdown: false },
-  { to: '#universities', label: 'Study Worldwide', sectionId: 'universities', hasDropdown: false },
-  { to: '#guidance', label: 'Branches', sectionId: 'guidance', hasDropdown: false },
+  { to: '#guidance', label: 'IELTS/PTE', sectionId: 'guidance', hasDropdown: false },
   { to: '#services', label: 'Our Services', sectionId: 'services', hasDropdown: false },
   { to: '#resources', label: 'Blogs', sectionId: 'resources', hasDropdown: false },
   { to: '#contact', label: 'Contact Us', sectionId: 'contact', hasDropdown: false },
 ]
 
 const socialLinks = [
-  { name: 'Facebook', href: '#' },
+  { name: 'Facebook', href: 'https://www.facebook.com/ZafarAli00' },
   { name: 'Instagram', href: '#' },
   { name: 'LinkedIn', href: '#' },
   { name: 'YouTube', href: '#' },
-  { name: 'TikTok', href: '#' },
+  { name: 'TikTok', href: 'https://www.tiktok.com/@zafarielts?_r=1&_t=ZS-91uUbxb8GK8' },
 ]
 
 export default function Header() {
@@ -96,23 +95,23 @@ export default function Header() {
       {/* Top Bar - Dark Blue with Contact Info */}
       <div className="bg-[#0F2B3D] text-white py-2">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-between text-sm gap-2 md:gap-0">
-            <div className="text-xs text-gray-300 hidden md:block">abspak.com</div>
+          <div className="flex flex-col md:flex-row items-center justify-end text-sm gap-2 md:gap-0">
             <div className="flex items-center gap-4 md:gap-6 text-xs md:text-sm">
-              <a href="tel:+923001234567" className="hover:text-secondary transition whitespace-nowrap">
-                +92 3 001 234 567
+              <a href="tel:+923199163311" className="hover:text-secondary transition whitespace-nowrap">
+                0319 9163311
               </a>
               <a href="mailto:info@abspak.com" className="hover:text-secondary transition whitespace-nowrap">
                 info@abspak.com
               </a>
             </div>
             <div className="flex items-center gap-3 md:gap-4">
-              <a href="#" className="text-xs hover:text-secondary transition hidden sm:inline">Gallery</a>
               <div className="flex items-center gap-2 md:gap-3">
                 {socialLinks.map((social) => (
                   <a
                     key={social.name}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="w-4 h-4 md:w-5 md:h-5 hover:text-secondary transition flex items-center justify-center"
                     aria-label={social.name}
                   >
