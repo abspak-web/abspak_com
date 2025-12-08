@@ -16,7 +16,7 @@ export default function IELTSHero() {
         >
           <SectionHeader
             eyebrow="IELTS Preparation"
-            title="IELTS Preparation Course in All Over Pakistan"
+            title="IELTS Preparation Course in at ABS Academy"
             subtitle="IELTS is a world-leading English language test that is being accepted in almost every part of the world. There are mainly two categories of IELTS (Academic & General). It is developed and being run by the British Council body. It's been over 30 years since IELTS has been making its mark for English-language testing in 140 countries worldwide."
             theme="dark"
           />
