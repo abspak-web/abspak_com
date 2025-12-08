@@ -95,7 +95,7 @@ export default function ContactForm() {
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
-                placeholder="+92 300 1234567"
+                placeholder="0319 9163311"
               />
             </div>
             <div>

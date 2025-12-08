@@ -21,7 +21,7 @@ export default function Hero() {
               Talk to a counselor
             </a>
             <a
-              href="https://wa.me/923001234567"
+              href="https://wa.me/923199163311"
               className="border border-white text-white font-semibold px-6 py-3 rounded-lg"
               target="_blank"
               rel="noreferrer"

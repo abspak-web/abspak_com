@@ -1,8 +1,8 @@
 export const contactChannels = [
   {
     label: 'WhatsApp Hotline',
-    value: '+92 300 1234567',
-    href: 'https://wa.me/923001234567',
+    value: '0319 9163311',
+    href: 'https://wa.me/923199163311',
     description: 'Instant responses during business hours (9 AM – 9 PM PKT). Perfect for quick questions, intake deadlines, and urgent visa updates.',
     icon: '💬',
     badge: 'Fastest response',

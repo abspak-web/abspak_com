@@ -7,8 +7,8 @@ const MotionAnchor = motion.a
 const channels = [
   {
     label: 'WhatsApp Hotline',
-    value: '+92 300 1234567',
-    href: 'https://wa.me/923001234567',
+    value: '0319 9163311',
+    href: 'https://wa.me/923199163311',
     note: 'Active 9 AM – 9 PM PKT',
   },
   {

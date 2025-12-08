@@ -7,6 +7,8 @@ import UniversitiesPage from './pages/UniversitiesPage'
 import AboutPage from './pages/AboutPage'
 import ResourcesPage from './pages/ResourcesPage'
 import ContactPage from './pages/ContactPage'
+import IELTSPage from './pages/IELTSPage'
+import BlogPage from './pages/BlogPage'
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/resources" element={<ResourcesPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/ielts" element={<IELTSPage />} />
+          <Route path="/blog" element={<BlogPage />} />
         </Routes>
       </Layout>
     </Router>

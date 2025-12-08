@@ -19,7 +19,7 @@ export default function ContactCTA() {
         </p>
         <div className="flex flex-wrap gap-4 justify-center">
           <a
-            href="https://wa.me/923001234567"
+            href="https://wa.me/923199163311"
             target="_blank"
             rel="noreferrer"
             className="bg-white text-primary font-semibold px-6 py-3 rounded-lg shadow-lg"
