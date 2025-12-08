@@ -4,7 +4,6 @@ import SuccessMetrics from './sections/SuccessMetrics'
 import ServicesStrip from './sections/ServicesStrip'
 import JourneySteps from './sections/JourneySteps'
 import PartnerNetwork from './sections/PartnerNetwork'
-import ResourceShowcase from './sections/ResourceShowcase'
 import Testimonials from './sections/Testimonials'
 import IELTSTestimonials from './sections/IELTSTestimonials'
 import FaqPreview from './sections/FaqPreview'
@@ -31,7 +30,6 @@ export default function HomeFeature() {
       <section id="universities"><PartnerNetwork /></section>
       <section id="media"><MediaSpotlight /></section>
       <section id="case-studies"><CaseShowcase /></section>
-      <section id="resources"><ResourceShowcase /></section>
       <section id="testimonials"><Testimonials /></section>
       <section id="ielts-testimonials"><IELTSTestimonials /></section>
       <section id="faq"><FaqPreview /></section>

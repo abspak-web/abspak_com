@@ -2,21 +2,23 @@ import { motion } from 'framer-motion'
 import SectionHeader from '../../../components/SectionHeader'
 import { fadeInUp } from '../../../components/motionConfig'
 import journeySteps from '../data/steps'
+import studyInLondon from '../../../assets/imgs/landscapes/study in london uk.jpg'
 
 const MotionArticle = motion.article
 
 export default function JourneySteps() {
   return (
     <section className="py-16 bg-white relative overflow-hidden">
-      {/* Background Image from Unsplash - Student journey/graduation */}
-      <div className="absolute inset-0 opacity-6">
+      {/* Background Image - Student journey */}
+      <div className="absolute inset-0 opacity-20">
         <img
-          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&q=80"
+          src={studyInLondon}
           alt="Student journey"
           className="w-full h-full object-cover"
         />
       </div>
-      <div className="relative max-w-6xl mx-auto px-4 space-y-10">
+      <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/80 to-white/85"></div>
+      <div className="relative max-w-6xl mx-auto px-4 space-y-10 z-10">
         <SectionHeader
           eyebrow="Student journey"
           title="Every phase mapped with clarity and accountability"

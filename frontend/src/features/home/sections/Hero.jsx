@@ -2,16 +2,11 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import image2 from '../../../assets/imgs/2.jpeg'
 import image3 from '../../../assets/imgs/3.jpeg'
-import studyInLondon from '../../../assets/imgs/landscapes/study in london uk.jpg'
 
-// Additional free stock images from Unsplash
+// Hero slider images - only image 2 and 3
 const heroImages = [
   image2,
   image3,
-  studyInLondon,
-  'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&q=80', // Students studying
-  'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1920&q=80', // Team collaboration
-  'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1920&q=80', // Education/books
 ]
 
 export default function HomeHero() {
