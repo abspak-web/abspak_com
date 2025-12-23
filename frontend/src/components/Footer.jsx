@@ -57,7 +57,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-white border-t border-slate-800">
+    <footer className="bg-[#0F2B3D] text-white border-t border-[#163F58]">
       <div className="max-w-6xl mx-auto px-4 py-12">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Company Info */}

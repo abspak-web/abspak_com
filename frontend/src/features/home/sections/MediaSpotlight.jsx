@@ -7,7 +7,7 @@ const MotionArticle = motion.article
 
 export default function MediaSpotlight() {
   return (
-    <section className="py-16 bg-slate-900 text-white">
+    <section className="py-16 bg-[#0F2B3D] text-white">
       <div className="max-w-6xl mx-auto px-4 space-y-8">
         <SectionHeader
           eyebrow="Seen in"

@@ -29,17 +29,33 @@ export default function PartnerNetwork() {
           title="Preferred pathways to leading UK universities"
           subtitle="Rooted in the UK: from Russell Group giants to modern city campuses and pathway colleges."
         />
-        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
           {ukUniversities.map((university, index) => (
             <MotionDiv
-              key={university}
-              className="bg-white border border-slate-200 rounded-xl px-5 py-4 text-sm font-medium text-slate-700 shadow-sm hover:border-primary/40 transition"
+              key={university.name}
+              className="bg-white border border-slate-200 rounded-xl px-4 py-6 flex items-center justify-center shadow-sm hover:border-primary/40 hover:shadow-md transition-all duration-300 group min-h-[100px]"
               variants={fadeInUp(0.05 * index)}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
             >
-              {university}
+              <img
+                src={university.logo}
+                alt={university.name}
+                className="max-h-14 w-auto object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-300 filter grayscale group-hover:grayscale-0"
+                loading="lazy"
+                onError={(e) => {
+                  // Fallback to text if image fails to load
+                  e.target.style.display = 'none'
+                  const fallback = e.target.nextElementSibling
+                  if (fallback) {
+                    fallback.style.display = 'block'
+                  }
+                }}
+              />
+              <span className="text-xs font-medium text-slate-700 text-center hidden">
+                {university.name}
+              </span>
             </MotionDiv>
           ))}
         </div>

@@ -32,7 +32,7 @@ export default function IELTSTestimonials() {
   }
 
   return (
-    <section className="py-16 bg-gradient-to-b from-white to-slate-50 overflow-hidden">
+    <section className="py-16 bg-gradient-to-b from-[#F0F9FF] to-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 space-y-10">
         <SectionHeader
           eyebrow="IELTS Success"
@@ -80,7 +80,7 @@ export default function IELTSTestimonials() {
 
                       {/* Name and CEFR Level */}
                       <div className="mb-4">
-                        <h3 className="font-semibold text-slate-900 text-lg">{testimonial.name}</h3>
+                        <h3 className="font-semibold text-[#0F2B3D] text-lg">{testimonial.name}</h3>
                         <p className="text-sm text-slate-500 mt-1">CEFR Level: {testimonial.cefrLevel}</p>
                       </div>
 
@@ -89,26 +89,26 @@ export default function IELTSTestimonials() {
                         <p className="text-xs uppercase tracking-wider text-primary font-semibold mb-1">
                           Overall Band Score
                         </p>
-                        <p className="text-3xl font-bold text-slate-900">{testimonial.scores.overall}</p>
+                        <p className="text-3xl font-bold text-[#0F2B3D]">{testimonial.scores.overall}</p>
                       </div>
 
                       {/* Individual Scores */}
                       <div className="grid grid-cols-2 gap-2 mb-4">
                         <div className="text-center p-2 bg-slate-50 rounded">
                           <p className="text-xs text-slate-500 mb-1">Listening</p>
-                          <p className="font-semibold text-slate-900">{testimonial.scores.listening}</p>
+                          <p className="font-semibold text-[#0F2B3D]">{testimonial.scores.listening}</p>
                         </div>
                         <div className="text-center p-2 bg-slate-50 rounded">
                           <p className="text-xs text-slate-500 mb-1">Reading</p>
-                          <p className="font-semibold text-slate-900">{testimonial.scores.reading}</p>
+                          <p className="font-semibold text-[#0F2B3D]">{testimonial.scores.reading}</p>
                         </div>
                         <div className="text-center p-2 bg-slate-50 rounded">
                           <p className="text-xs text-slate-500 mb-1">Writing</p>
-                          <p className="font-semibold text-slate-900">{testimonial.scores.writing}</p>
+                          <p className="font-semibold text-[#0F2B3D]">{testimonial.scores.writing}</p>
                         </div>
                         <div className="text-center p-2 bg-slate-50 rounded">
                           <p className="text-xs text-slate-500 mb-1">Speaking</p>
-                          <p className="font-semibold text-slate-900">{testimonial.scores.speaking}</p>
+                          <p className="font-semibold text-[#0F2B3D]">{testimonial.scores.speaking}</p>
                         </div>
                       </div>
 

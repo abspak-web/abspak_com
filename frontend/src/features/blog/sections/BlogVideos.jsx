@@ -50,9 +50,9 @@ export default function BlogVideos() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
-              className="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 bg-slate-900"
+              className="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 bg-[#0F2B3D]"
             >
-              <div className="aspect-video relative bg-black rounded-t-2xl">
+              <div className="aspect-video relative bg-[#0F2B3D] rounded-t-2xl">
                 <video
                   src={video.src}
                   controls
@@ -64,7 +64,7 @@ export default function BlogVideos() {
                   Your browser does not support the video tag.
                 </video>
               </div>
-              <div className="bg-slate-900 rounded-b-2xl p-4">
+              <div className="bg-[#0F2B3D] rounded-b-2xl p-4">
                 <h3 className="text-white font-semibold text-sm md:text-base">{video.title}</h3>
               </div>
             </motion.div>
