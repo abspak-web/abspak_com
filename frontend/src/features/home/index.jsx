@@ -1,4 +1,5 @@
 import Hero from './sections/Hero'
+import ImageCollage from './sections/ImageCollage'
 import Highlights from './sections/Highlights'
 import SuccessMetrics from './sections/SuccessMetrics'
 import ServicesStrip from './sections/ServicesStrip'
@@ -20,6 +21,7 @@ export default function HomeFeature() {
   return (
     <>
       <section id="hero"><Hero /></section>
+      <section id="image-collage"><ImageCollage /></section>
       <section id="highlights"><Highlights /></section>
       <section id="guidance"><GuidancePillars /></section>
       <section id="metrics"><SuccessMetrics /></section>
