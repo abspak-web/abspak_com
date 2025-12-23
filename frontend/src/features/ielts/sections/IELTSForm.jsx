@@ -10,7 +10,6 @@ export default function IELTSForm() {
     mobile: '',
     timing: '',
     duration: '',
-    office: '',
     agreeTerms: false,
     contactMe: false,
     receiveEmails: false,
@@ -169,34 +168,6 @@ export default function IELTSForm() {
                     </label>
                   ))}
                 </div>
-              </div>
-
-              <div>
-                <label htmlFor="office" className="block text-sm font-medium text-slate-700 mb-2">
-                  Office
-                </label>
-                <select
-                  id="office"
-                  name="office"
-                  value={formData.office}
-                  onChange={handleChange}
-                  required
-                  className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition"
-                >
-                  <option value="">Select an office</option>
-                  <option value="Lahore - DHA">Lahore - DHA</option>
-                  <option value="Lahore - Gulberg">Lahore - Gulberg</option>
-                  <option value="Lahore - Johar Town">Lahore - Johar Town</option>
-                  <option value="Karachi - DHA">Karachi - DHA</option>
-                  <option value="Karachi - PECHS">Karachi - PECHS</option>
-                  <option value="Karachi - Gulistan-e-Johar">Karachi - Gulistan-e-Johar</option>
-                  <option value="Islamabad">Islamabad</option>
-                  <option value="Rawalpindi">Rawalpindi</option>
-                  <option value="Faisalabad">Faisalabad</option>
-                  <option value="Gujranwala">Gujranwala</option>
-                  <option value="Peshawar - 1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000">Peshawar - 1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000</option>
-                  <option value="Mardan">Mardan</option>
-                </select>
               </div>
 
               <div className="space-y-4 pt-4">
