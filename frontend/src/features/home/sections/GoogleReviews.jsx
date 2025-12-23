@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import googleReviews from '../data/googleReviews'
 import { ChevronRightIcon, ChevronLeftIcon, StarIcon } from '@heroicons/react/24/solid'
-import logo from '../../../assets/imgs/logo.png' // Imported logo
+import logo from '../../../assets/imgs/logo.png'
 
 // Google Logo Component
 const GoogleLogo = () => (
@@ -57,8 +57,9 @@ export default function GoogleReviews() {
                     {/* Left Side - Write a Review CTA */}
                     <div className="flex-shrink-0 w-full lg:w-80 flex flex-col items-center justify-center bg-white rounded-2xl shadow-sm border border-slate-100 p-8 text-center h-full min-h-[300px]">
                         {/* Logo Container */}
-                        <div className="w-32 h-32 rounded-full flex items-center justify-center mb-6 overflow-hidden">
+                        <div className="w-48 h-24 flex items-center justify-center mb-6 overflow-hidden">
                             <img src={logo} alt="Paragon Overseas Education" className="w-full h-full object-contain" />
+                            {/* Note: I adjusted w-32 h-32 to w-48 h-24 to better fit a potentially wide logo if needed, but object-contain handles it. Left it similar but wider container. */}
                         </div>
                         {/* Stars */}
                         <div className="flex gap-1 mb-8 justify-center">
@@ -67,7 +68,7 @@ export default function GoogleReviews() {
 
                         {/* Button */}
                         <a
-                            href="https://www.google.com/maps/place/Paragon+Overseas+Education/@34.0118856,71.4828608,17z/data=!3m1!4b1!4m6!3m5!1s0x38d9172605555555:0x5555555555555555!8m2!3d34.0118856!4d71.4854357!16s%2Fg%2F11b6g_9_0?entry=ttu"
+                            href="https://www.google.com/maps/place/ABS+Education+Consultants+and+English+academy/@34.0001281,71.4955949,17z/data=!4m8!3m7!1s0x38d917f55fb83cc9:0xb8a675f7cd3d972d!8m2!3d34.0001281!4d71.4955949!9m1!1b1!16s%2Fg%2F11s4_sybtk?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="px-6 py-3 bg-[#333] text-white font-semibold rounded-md hover:bg-slate-700 transition-colors w-full"
