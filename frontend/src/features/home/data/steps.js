@@ -1,27 +1,19 @@
 export const journeySteps = [
   {
-    title: 'Profile Discovery',
-    description: 'Assess academics, finances, and preferred UK cities/campuses.',
+    title: 'Get Details',
+    description: 'Contact us for initial details and get advice from our professional consultants.',
   },
   {
-    title: 'University Shortlist',
-    description: 'Match students with best-fit UK universities and scholarship options.',
+    title: 'Initiate Case',
+    description: 'Submit your documents we will start finding the best opportunities for you.',
   },
   {
-    title: 'Application Crafting',
-    description: 'SOP guidance, agent portals, UCAS, and direct submissions reviewed line-by-line.',
+    title: 'Get Offer Letter',
+    description: 'After applying to some top universities, you will get an offer letter from the university.',
   },
   {
-    title: 'Offer & Decision',
-    description: 'Track offers, compare scholarship terms, and finalize CAS deposit plans.',
-  },
-  {
-    title: 'Visa & Compliance',
-    description: 'CAS, visa application, interview prep, and regulation updates.',
-  },
-  {
-    title: 'Pre-departure & Career',
-    description: 'Accommodation tips, arrival support, and Graduate Route career planning.',
+    title: 'Admission Done',
+    description: 'Following the offer letter, you get admission to the university, submit the fee, and done.',
   },
 ]
 

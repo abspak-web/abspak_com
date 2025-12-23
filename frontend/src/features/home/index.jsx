@@ -17,6 +17,8 @@ import NewsletterCTA from './sections/NewsletterCTA'
 import UKAdvantage from './sections/UKAdvantage'
 import ContactCTA from '../../sections/ContactCTA'
 
+import GoogleReviews from './sections/GoogleReviews'
+
 export default function HomeFeature() {
   return (
     <>
@@ -34,6 +36,7 @@ export default function HomeFeature() {
       <section id="case-studies"><CaseShowcase /></section>
       <section id="testimonials"><Testimonials /></section>
       <section id="ielts-testimonials"><IELTSTestimonials /></section>
+      <section id="google-reviews"><GoogleReviews /></section>
       <section id="faq"><FaqPreview /></section>
       <section id="advisors"><AdvisorConnect /></section>
       <section id="newsletter"><NewsletterCTA /></section>
