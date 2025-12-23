@@ -4,10 +4,10 @@ import { motion, AnimatePresence } from 'framer-motion'
 import logo from '../assets/imgs/logo.png'
 
 const navItems = [
-  { to: '#highlights', label: 'Company', sectionId: 'highlights', hasDropdown: false, isPage: false },
   { to: '#uk-advantage', label: 'Study Destinations', sectionId: 'uk-advantage', hasDropdown: false, isPage: false },
-  { to: '/ielts', label: 'IELTS/PTE', sectionId: 'guidance', hasDropdown: false, isPage: true },
   { to: '#services', label: 'Our Services', sectionId: 'services', hasDropdown: false, isPage: false },
+  { to: '/ielts', label: 'IELTS/PTE', sectionId: 'guidance', hasDropdown: false, isPage: true },
+  { to: '#highlights', label: 'About Us', sectionId: 'highlights', hasDropdown: false, isPage: false },
   { to: '/blog', label: 'Blogs', sectionId: 'resources', hasDropdown: false, isPage: true },
   { to: '#contact', label: 'Contact Us', sectionId: 'contact', hasDropdown: false, isPage: false },
 ]
