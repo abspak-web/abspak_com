@@ -165,6 +165,10 @@ export default function Footer() {
                 </a>
               </div>
               <div>
+                <p className="font-semibold text-white mb-1">Address</p>
+                <p className="leading-relaxed">1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000</p>
+              </div>
+              <div>
                 <p className="font-semibold text-white mb-1">Office Hours</p>
                 <p>Mon-Fri: 9 AM - 6 PM PKT</p>
                 <p>Sat: 10 AM - 2 PM PKT</p>

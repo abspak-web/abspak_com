@@ -131,8 +131,8 @@ export default function IELTSForm() {
                 <label className="block text-sm font-medium text-slate-700 mb-2">
                   Your preferred Timings
                 </label>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                  {['11.00am to 1.00pm', '02.00pm to 4.00pm', '05.00pm to 7.00pm'].map((timing) => (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  {['9.00am to 11.00am', '3.00pm to 5.00pm'].map((timing) => (
                     <label key={timing} className="flex items-center p-3 border border-slate-300 rounded-lg cursor-pointer hover:bg-slate-50 transition">
                       <input
                         type="radio"
@@ -154,7 +154,7 @@ export default function IELTSForm() {
                   Course Duration
                 </label>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                  {['2 Weeks', '4 Weeks', '8 Weeks'].map((duration) => (
+                  {['4 Weeks', '8 Weeks', '12 Weeks'].map((duration) => (
                     <label key={duration} className="flex items-center p-3 border border-slate-300 rounded-lg cursor-pointer hover:bg-slate-50 transition">
                       <input
                         type="radio"
@@ -194,7 +194,7 @@ export default function IELTSForm() {
                   <option value="Rawalpindi">Rawalpindi</option>
                   <option value="Faisalabad">Faisalabad</option>
                   <option value="Gujranwala">Gujranwala</option>
-                  <option value="Peshawar">Peshawar</option>
+                  <option value="Peshawar - 1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000">Peshawar - 1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000</option>
                   <option value="Mardan">Mardan</option>
                 </select>
               </div>

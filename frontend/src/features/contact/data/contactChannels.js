@@ -26,6 +26,15 @@ export const contactChannels = [
     badge: 'Free consultation',
     color: 'from-secondary to-sky-600',
   },
+  {
+    label: 'Office Address',
+    value: '1st Floor, Dehleez Food, University Rd, Next to Allied Bank, Opposite Custom House, Shaheen Town, Peshawar, 25000',
+    href: '#',
+    description: 'Visit us at our office location. We welcome walk-in consultations during business hours.',
+    icon: '📍',
+    badge: 'Visit us',
+    color: 'from-amber-500 to-orange-600',
+  },
 ]
 
 export const officeHours = {

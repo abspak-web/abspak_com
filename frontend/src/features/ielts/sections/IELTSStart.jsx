@@ -4,9 +4,8 @@ import SectionHeader from '../../../components/SectionHeader'
 
 export default function IELTSStart() {
   const timeSlots = [
-    '11.00 am to 1.00 pm',
-    '2.00 pm to 4.00 pm',
-    '5.00 pm to 7.00 pm'
+    '9.00 am to 11.00 am',
+    '3.00 pm to 5.00 pm'
   ]
 
   return (
@@ -37,7 +36,7 @@ export default function IELTSStart() {
 
           <div className="mt-10 bg-primary/5 rounded-xl p-8 border border-primary/20">
             <h3 className="text-xl font-semibold text-slate-900 mb-4">
-              To make it feasible for our students, we offer three different time slots as below:
+              To make it feasible for our students, we offer two different time slots as below:
             </h3>
             <ul className="space-y-3">
               {timeSlots.map((slot, index) => (

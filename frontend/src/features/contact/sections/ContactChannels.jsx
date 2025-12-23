@@ -20,7 +20,7 @@ export default function ContactChannels() {
           </p>
         </motion.div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {contactChannels.map((channel, index) => (
             <motion.a
               key={channel.label}
