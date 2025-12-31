@@ -7,3 +7,5 @@
 7. in section : Our services oin the home page. ues the color icons. 
 8. FAQ theme color
 9. change company to about us
+
+changes done by hani
