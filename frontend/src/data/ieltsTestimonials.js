@@ -21,7 +21,6 @@ export const ieltsTestimonials = [
       speaking: 7.0,
     },
     cefrLevel: 'C1',
-    message: 'Congratulations to #Dr. Ayesha on achieving more than the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 2,
@@ -35,7 +34,6 @@ export const ieltsTestimonials = [
       speaking: 6.0,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #Abubakkar on achieving the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 3,
@@ -49,7 +47,6 @@ export const ieltsTestimonials = [
       speaking: 6.0,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #WaqarAslam on achieving the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 4,
@@ -63,7 +60,6 @@ export const ieltsTestimonials = [
       speaking: 5.5,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #ObaidUllah on achieving the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 5,
@@ -77,7 +73,6 @@ export const ieltsTestimonials = [
       speaking: 7.0,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #Zeeshan on achieving the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 6,
@@ -91,7 +86,6 @@ export const ieltsTestimonials = [
       speaking: 5.5,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #Abdullah on achieving more than the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 7,
@@ -105,7 +99,6 @@ export const ieltsTestimonials = [
       speaking: 6.0,
     },
     cefrLevel: 'B2',
-    message: 'Congratulations to #Saif_Ullah on achieving more than the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
   {
     id: 8,
@@ -119,7 +112,6 @@ export const ieltsTestimonials = [
       speaking: 7.5,
     },
     cefrLevel: 'C1',
-    message: 'Congratulations to #Maria_Rauf for achieving more than the required bands in 𝗜𝗘𝗟𝗧𝗦.',
   },
 ]
 

@@ -112,10 +112,6 @@ export default function IELTSTestimonials() {
                         </div>
                       </div>
 
-                      {/* Message */}
-                      <p className="text-sm text-slate-600 italic leading-relaxed border-t border-slate-200 pt-4 mt-auto">
-                        {testimonial.message}
-                      </p>
                     </MotionArticle>
                   ))}
                 </AnimatePresence>
