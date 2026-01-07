@@ -70,7 +70,7 @@ export default function IELTSTestimonials() {
                       className="border border-slate-200 rounded-2xl p-6 shadow-sm bg-white hover:shadow-lg transition-shadow duration-300 overflow-hidden group h-full flex flex-col"
                     >
                       {/* Image */}
-                      <div className="relative w-full h-48 mb-4 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0">
+                      <div className="relative w-full h-48 mb-4 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0 border border-secondary">
                         <img
                           src={testimonial.image}
                           alt={testimonial.name}
