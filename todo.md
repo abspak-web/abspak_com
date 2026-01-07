@@ -8,4 +8,4 @@
 8. FAQ theme color
 9. change company to about us
 
-changes done by hani
+changes in the ielts success section

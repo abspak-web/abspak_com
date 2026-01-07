@@ -85,7 +85,7 @@ export default function IELTSTestimonials() {
                       </div>
 
                       {/* Overall Score - Highlighted */}
-                      <div className="mb-4 p-3 bg-gradient-to-br from-primary/10 to-primary/5 rounded-lg border border-primary/20">
+                      <div className="mb-4 p-3 bg-secondary rounded-lg border border-primary/20">
                         <p className="text-xs uppercase tracking-wider text-primary font-semibold mb-1">
                           Overall Band Score
                         </p>

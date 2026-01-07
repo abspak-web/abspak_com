@@ -4,7 +4,7 @@ import SectionHeader from '../../../components/SectionHeader'
 
 export default function IELTSWorldwide() {
   return (
-    <section className="py-16 bg-slate-50">
+    <section className="py-16 bg-sky-50">
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
           variants={fadeInUp()}
