@@ -39,7 +39,7 @@ export default function HomeHero() {
   }
 
   return (
-    <section className="relative overflow-hidden w-full min-h-[400px] lg:min-h-[450px]">
+    <section className="relative overflow-hidden w-full">
       {/* Full-width Image Slider */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -48,7 +48,7 @@ export default function HomeHero() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className="relative w-full h-[400px] lg:h-[450px]"
+          className="relative w-full aspect-[4/3] md:aspect-[16/9] lg:aspect-[21/9]"
         >
           <img
             src={heroImages[currentSlide]}
@@ -104,9 +104,8 @@ export default function HomeHero() {
           <button
             key={index}
             onClick={() => goToSlide(index)}
-            className={`w-2 h-2 rounded-full transition ${
-              index === currentSlide ? 'bg-primary w-6' : 'bg-gray-300'
-            }`}
+            className={`w-2 h-2 rounded-full transition ${index === currentSlide ? 'bg-primary w-6' : 'bg-gray-300'
+              }`}
             aria-label={`Go to slide ${index + 1}`}
           />
         ))}

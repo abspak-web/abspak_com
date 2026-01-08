@@ -8,7 +8,5 @@
 8. FAQ theme color
 9. change company to about us
 
-contact us button updated
-results in changes.
-change 0001
-to 0002
+results updated today.up
+changes in the responsive hero section
