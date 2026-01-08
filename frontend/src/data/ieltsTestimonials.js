@@ -7,6 +7,7 @@ import zeeshanImg from '../assets/imgs/ielts-testimonial/zeeshan.jpg'
 import abdullahImg from '../assets/imgs/ielts-testimonial/abdullah.jpg'
 import saifUllahImg from '../assets/imgs/ielts-testimonial/saif-ullah.jpg'
 import mariaRaufImg from '../assets/imgs/ielts-testimonial/maria-rauf.jpg'
+import qurratulAinImg from '../assets/imgs/ielts-testimonial/qurratul-ain.jpg'
 
 export const ieltsTestimonials = [
   {
@@ -112,6 +113,19 @@ export const ieltsTestimonials = [
       speaking: 7.5,
     },
     cefrLevel: 'C1',
+  },
+  {
+    id: 9,
+    name: 'Qurratul Ain',
+    image: qurratulAinImg,
+    scores: {
+      overall: 6.5,
+      listening: 7.5,
+      reading: 6.0,
+      writing: 6.0,
+      speaking: 6.5,
+    },
+    cefrLevel: 'B2',
   },
 ]
 
