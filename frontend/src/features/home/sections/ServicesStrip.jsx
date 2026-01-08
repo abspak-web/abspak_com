@@ -14,18 +14,18 @@ const MotionArticle = motion.article
 const serviceIcons = [
   {
     Icon: AcademicCapIcon,
-    gradient: 'from-blue-500 to-cyan-500',
-    bgColor: 'bg-blue-50',
+    iconColor: 'text-blue-600',
+    bgColor: 'bg-blue-100',
   },
   {
     Icon: DocumentCheckIcon,
-    gradient: 'from-emerald-500 to-teal-500',
-    bgColor: 'bg-emerald-50',
+    iconColor: 'text-emerald-600',
+    bgColor: 'bg-emerald-100',
   },
   {
     Icon: BriefcaseIcon,
-    gradient: 'from-purple-500 to-pink-500',
-    bgColor: 'bg-purple-50',
+    iconColor: 'text-purple-600',
+    bgColor: 'bg-purple-100',
   },
 ]
 
@@ -50,7 +50,7 @@ export default function ServicesStrip() {
         />
         <div className="grid gap-6 md:grid-cols-3 relative z-10">
           {services.map((service, index) => {
-            const { Icon, gradient, bgColor } = serviceIcons[index]
+            const { Icon, iconColor, bgColor } = serviceIcons[index]
             return (
               <MotionArticle
                 key={service.title}
@@ -61,8 +61,8 @@ export default function ServicesStrip() {
                 viewport={viewportSettings}
               >
                 <div className="flex items-start gap-4">
-                  <div className={`flex-shrink-0 w-14 h-14 rounded-xl bg-gradient-to-br ${gradient} flex items-center justify-center shadow-lg`}>
-                    <Icon className="w-7 h-7 text-white" />
+                  <div className={`flex-shrink-0 w-14 h-14 rounded-xl ${bgColor} flex items-center justify-center shadow-sm`}>
+                    <Icon className={`w-7 h-7 ${iconColor}`} />
                   </div>
                   <div className="flex-1">
                     <span className="text-xs font-semibold uppercase tracking-[0.3em] text-primary">

@@ -1,12 +1,17 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import image2 from '../../../assets/imgs/2.jpeg'
+import image2 from '../../../assets/imgs/2.jpeg'
 import image3 from '../../../assets/imgs/3.jpeg'
+import image4 from '../../../assets/imgs/hero-study-uk-1.png'
+import image5 from '../../../assets/imgs/hero-study-uk-2.png'
 
 // Hero slider images - only image 2 and 3
 const heroImages = [
   image2,
   image3,
+  image4,
+  image5,
 ]
 
 export default function HomeHero() {
