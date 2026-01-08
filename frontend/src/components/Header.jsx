@@ -58,12 +58,12 @@ export default function Header() {
     if (e && preventDefault) {
       e.preventDefault()
     }
-    
+
     // If it's a page link, navigate to it (handled by Link component, but keep for anchor fallback)
     if (item.isPage) {
       return // Link component handles navigation
     }
-    
+
     // If not on home page, navigate to home first
     if (location.pathname !== '/') {
       window.location.href = `/#${item.sectionId}`
@@ -81,13 +81,13 @@ export default function Header() {
         top: offsetPosition,
         behavior: 'smooth'
       })
-      
+
       // Update active section
       setActiveSection(item.to)
-      
+
       // Update URL hash without scrolling
       window.history.pushState(null, '', item.to)
-      
+
       // Close mobile menu if open
       setIsMobileMenuOpen(false)
     }
@@ -145,15 +145,14 @@ export default function Header() {
 
       {/* Navigation Bar */}
       <div
-        className={`bg-white border-b transition-all duration-300 ${
-          isScrolled ? 'shadow-md' : ''
-        }`}
+        className={`bg-white border-b transition-all duration-300 ${isScrolled ? 'shadow-md' : ''
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-center justify-between py-3">
             {/* Logo */}
-            <a 
-              href="/" 
+            <a
+              href="/"
               className="flex items-center gap-3"
               onClick={(e) => {
                 if (location.pathname === '/') {
@@ -174,35 +173,35 @@ export default function Header() {
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-1">
               {navItems.map((item) => {
-                const isActive = (item.isPage && location.pathname === item.to) || 
+                const isActive = (item.isPage && location.pathname === item.to) ||
                   (!item.isPage && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
-                
+
                 if (item.isPage) {
                   return (
                     <Link
                       key={item.to}
                       to={item.to}
-                      className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${
-                        isActive
+                      className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${isActive
                           ? 'text-primary'
                           : 'text-slate-700 hover:text-primary'
-                      }`}
+                        }`}
                     >
                       {item.label}
                     </Link>
                   )
                 }
-                
+
                 return (
                   <a
                     key={item.to}
                     href={item.to}
                     onClick={(e) => scrollToSection(item, true, e)}
-                    className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${
-                      isActive
-                        ? 'text-primary'
-                        : 'text-slate-700 hover:text-primary'
-                    }`}
+                    className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${item.label === 'Contact Us'
+                        ? 'bg-[#163f58] text-white hover:bg-[#3ab9ce] rounded-lg !px-6 shadow-sm'
+                        : isActive
+                          ? 'text-primary'
+                          : 'text-slate-700 hover:text-primary'
+                      }`}
                   >
                     {item.label}
                   </a>
@@ -244,36 +243,34 @@ export default function Header() {
                 className="lg:hidden pb-4 space-y-1"
               >
                 {navItems.map((item) => {
-                  const isActive = (item.isPage && location.pathname === item.to) || 
+                  const isActive = (item.isPage && location.pathname === item.to) ||
                     (!item.isPage && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
-                  
+
                   if (item.isPage) {
                     return (
                       <Link
                         key={item.to}
                         to={item.to}
-                        className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${
-                          isActive
+                        className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${isActive
                             ? 'bg-primary text-white font-semibold'
                             : 'text-slate-600 hover:bg-slate-100'
-                        }`}
+                          }`}
                         onClick={() => setIsMobileMenuOpen(false)}
                       >
                         {item.label}
                       </Link>
                     )
                   }
-                  
+
                   return (
                     <a
                       key={item.to}
                       href={item.to}
                       onClick={(e) => scrollToSection(item, true, e)}
-                      className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${
-                        isActive
+                      className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${isActive
                           ? 'bg-primary text-white font-semibold'
                           : 'text-slate-600 hover:bg-slate-100'
-                      }`}
+                        }`}
                     >
                       {item.label}
                     </a>
