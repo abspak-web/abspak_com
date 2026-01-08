@@ -36,14 +36,13 @@ export default function FaqPreview() {
                 viewport={{ once: true, amount: 0.3 }}
               >
                 <button
-                  className="w-full flex justify-between items-center px-6 py-4 bg-primary text-white rounded-xl hover:bg-primary-dark transition-colors duration-200"
+                  className="w-full flex justify-between items-center px-6 py-4 bg-secondary text-white rounded-xl hover:bg-[#163F58] transition-colors duration-200"
                   onClick={() => setOpenIndex(isOpen ? -1 : index)}
                 >
                   <span className="font-semibold text-left pr-4">{faq.question}</span>
                   <svg
-                    className={`w-5 h-5 flex-shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180' : ''
-                    }`}
+                    className={`w-5 h-5 flex-shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''
+                      }`}
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"

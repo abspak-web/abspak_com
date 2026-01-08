@@ -8,6 +8,8 @@ import abdullahImg from '../assets/imgs/ielts-testimonial/abdullah.jpg'
 import saifUllahImg from '../assets/imgs/ielts-testimonial/saif-ullah.jpg'
 import mariaRaufImg from '../assets/imgs/ielts-testimonial/maria-rauf.jpg'
 import qurratulAinImg from '../assets/imgs/ielts-testimonial/qurratul-ain.jpg'
+import jabbarAbdulImg from '../assets/imgs/ielts-testimonial/jabbar-abdul.jpg'
+import hishamKhattakImg from '../assets/imgs/ielts-testimonial/hisham-khattak.jpg'
 
 export const ieltsTestimonials = [
   {
@@ -124,6 +126,32 @@ export const ieltsTestimonials = [
       reading: 6.0,
       writing: 6.0,
       speaking: 6.5,
+    },
+    cefrLevel: 'B2',
+  },
+  {
+    id: 10,
+    name: 'Jabbar Abdul',
+    image: jabbarAbdulImg,
+    scores: {
+      overall: 6.5,
+      listening: 7.0,
+      reading: 7.0,
+      writing: 6.5,
+      speaking: 6.0,
+    },
+    cefrLevel: 'B2',
+  },
+  {
+    id: 11,
+    name: 'Hisham Khattak',
+    image: hishamKhattakImg,
+    scores: {
+      overall: 6.0,
+      listening: 7.0,
+      reading: 6.5,
+      writing: 6.0,
+      speaking: 6.0,
     },
     cefrLevel: 'B2',
   },
