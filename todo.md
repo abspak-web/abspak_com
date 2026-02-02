@@ -9,4 +9,4 @@
 9. change company to about us
 
 results updated today.up
-changes in the responsive hero section
+changes are 
