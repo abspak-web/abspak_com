@@ -4,6 +4,7 @@ import Highlights from './sections/Highlights'
 import SuccessMetrics from './sections/SuccessMetrics'
 import ServicesStrip from './sections/ServicesStrip'
 import JourneySteps from './sections/JourneySteps'
+import UKStudyVisa from './sections/UKStudyVisa'
 import PartnerNetwork from './sections/PartnerNetwork'
 import Testimonials from './sections/Testimonials'
 import IELTSTestimonials from './sections/IELTSTestimonials'
@@ -30,6 +31,7 @@ export default function HomeFeature() {
       <section id="uk-advantage"><UKAdvantage /></section>
       <section id="services"><ServicesStrip /></section>
       <section id="journey"><JourneySteps /></section>
+      <section id="uk-study-visa"><UKStudyVisa /></section>
       <section id="timeline"><TimelineRoadmap /></section>
       <section id="universities"><PartnerNetwork /></section>
       <section id="media"><MediaSpotlight /></section>
