@@ -33,8 +33,8 @@ export default function HomeFeature() {
       <section id="services"><ServicesStrip /></section>
       <section id="journey"><JourneySteps /></section>
       <section id="uk-study-visa"><UKStudyVisa /></section>
-      <section id="visa-success-reviews"><VisaSuccessReviews /></section>
       <section id="timeline"><TimelineRoadmap /></section>
+      <section id="visa-success-reviews"><VisaSuccessReviews /></section>
       <section id="universities"><PartnerNetwork /></section>
       <section id="media"><MediaSpotlight /></section>
       <section id="case-studies"><CaseShowcase /></section>
