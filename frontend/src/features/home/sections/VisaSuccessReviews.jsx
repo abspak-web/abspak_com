@@ -76,15 +76,15 @@ export default function VisaSuccessReviews() {
                             </div>
                         </div>
                         <p className="text-slate-600 mb-8 flex-grow leading-relaxed">
-                            "ABS consultants were incredibly helpful in identifying the right university for my master's program. Their expertise in visa documentation is unmatched."
+                            "ABS Consultants helped me throughout the process of visa consultation & finding me the right choice to study my master studies, come and feel the difference with ABS Consultants."
                         </p>
                         <div className="flex items-center gap-4 mt-auto">
                             <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary font-bold text-lg">
-                                SA
+                                MO
                             </div>
                             <div>
-                                <h4 className="font-bold text-slate-900">Sarah Ahmed</h4>
-                                <p className="text-sm text-slate-500">Postgrad Student</p>
+                                <h4 className="font-bold text-slate-900">M Osama</h4>
+                                <p className="text-sm text-slate-500">MBA, University of Sunderland</p>
                             </div>
                         </div>
                     </motion.div>
