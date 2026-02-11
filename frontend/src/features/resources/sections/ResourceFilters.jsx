@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import { resourceCategories } from '../data/resources'
+import logo from '../../../assets/imgs/logo.png'
 
 export default function ResourceFilters({ activeFilter, onFilterChange, searchQuery, onSearchChange }) {
   return (
@@ -12,27 +13,29 @@ export default function ResourceFilters({ activeFilter, onFilterChange, searchQu
     >
       <div className="max-w-6xl mx-auto px-4 space-y-6">
         <div className="flex flex-col sm:flex-row gap-4">
-          <div className="flex-1">
+          <div className="flex-1 relative">
+            <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+              <img src={logo} alt="ABS" className="h-6 w-6 object-contain opacity-50" />
+            </div>
             <input
               type="text"
               placeholder="Search resources by title, category, or keyword..."
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
-              className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+              className="w-full pl-12 pr-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
             />
           </div>
         </div>
-        
+
         <div className="flex flex-wrap gap-3">
           {resourceCategories.map((category) => (
             <button
               key={category.value}
               onClick={() => onFilterChange(category.value)}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition ${
-                activeFilter === category.value
+              className={`px-4 py-2 rounded-full text-sm font-medium transition ${activeFilter === category.value
                   ? 'bg-primary text-white shadow-lg'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-              }`}
+                }`}
             >
               {category.label}
             </button>
