@@ -27,7 +27,7 @@ export default function ContactCTA() {
             Message on WhatsApp
           </a>
           <a
-            href="mailto:hello@abseducation.com"
+            href="mailto:info.absenglish@gmail.com"
             className="border border-white text-white font-semibold px-6 py-3 rounded-lg"
           >
             Email our team

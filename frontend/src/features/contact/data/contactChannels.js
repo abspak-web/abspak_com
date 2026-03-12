@@ -10,8 +10,8 @@ export const contactChannels = [
   },
   {
     label: 'Email Desk',
-    value: 'hello@abseducation.com',
-    href: 'mailto:hello@abseducation.com',
+    value: 'info.absenglish@gmail.com',
+    href: 'mailto:info.absenglish@gmail.com',
     description: 'Detailed queries, application documents, and follow-ups. Same-day responses guaranteed.',
     icon: '✉️',
     badge: 'Same-day reply',

@@ -17,4 +17,5 @@ ABS Visit.
  - Draged this section one step down
  - fav icon added 02 
  - email update in bottombar 
+ - email updated throughout the website
 

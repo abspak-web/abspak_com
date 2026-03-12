@@ -13,8 +13,8 @@ const channels = [
   },
   {
     label: 'Email Desk',
-    value: 'hello@abseducation.com',
-    href: 'mailto:hello@abseducation.com',
+    value: 'info.absenglish@gmail.com',
+    href: 'mailto:info.absenglish@gmail.com',
     note: 'Same-day responses',
   },
   {

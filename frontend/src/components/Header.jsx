@@ -104,8 +104,8 @@ export default function Header() {
               <a href="tel:+923199163311" className="hover:text-secondary transition whitespace-nowrap">
                 0319 9163311
               </a>
-              <a href="mailto:info@abspak.com" className="hover:text-secondary transition whitespace-nowrap">
-                info@abspak.com
+              <a href="mailto:info.absenglish@gmail.com" className="hover:text-secondary transition whitespace-nowrap">
+                info.absenglish@gmail.com
               </a>
             </div>
             {/* Social Icons - Right Side */}
