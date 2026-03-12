@@ -158,10 +158,10 @@ export default function Footer() {
               <div>
                 <p className="font-semibold text-white mb-1">Email</p>
                 <a
-                  href="mailto:hello@abseducation.com"
+                  href="mailto:info.absenglish@gmail.com"
                   className="hover:text-primary transition"
                 >
-                  hello@abseducation.com
+                  info.absenglish@gmail.com
                 </a>
               </div>
               <div>
