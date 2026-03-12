@@ -16,3 +16,5 @@ ABS Visit.
  - changes in Sarah Ahmad review, replace by Osama review
  - Draged this section one step down
  - fav icon added 02 
+ - email update in bottombar 
+
