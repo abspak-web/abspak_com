@@ -1,0 +1,62 @@
+/* ABS Brand Colors - CSS Custom Properties */
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #163F58;
+  --color-secondary: #3AB9CE;
+  --color-white: #FFFFFF;
+  
+  /* Primary Color Variations */
+  --color-primary-light: #1F5475;
+  --color-primary-dark: #0F2B3D;
+  --color-primary-lighter: #2C6B90;
+  --color-primary-darker: #091A26;
+  
+  /* Secondary Color Variations */
+  --color-secondary-light: #67CDE0;
+  --color-secondary-dark: #2A8FA1;
+  --color-secondary-lighter: #A0E2EE;
+  --color-secondary-darker: #1C6775;
+  
+  /* White Variations */
+  --color-white-off: #F8F9FA;
+  --color-white-gray: #F1F3F4;
+  --color-white-dark: #E8EAED;
+  
+  /* Semantic Colors */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+  
+  /* Text Colors */
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  
+  /* Background Colors */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F9FAFB;
+  --color-bg-tertiary: #F3F4F6;
+  
+  /* Shadow Colors */
+  --color-shadow-primary: rgba(22, 63, 88, 0.15);
+  --color-shadow-secondary: rgba(58, 185, 206, 0.2);
+  
+  /* Border Colors */
+  --color-border-primary: rgba(22, 63, 88, 0.25);
+  --color-border-secondary: rgba(58, 185, 206, 0.25);
+  --color-border-light: #E5E7EB;
+}
+
+/* Dark mode support (if needed later) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg-primary: #1F2937;
+    --color-bg-secondary: #111827;
+    --color-bg-tertiary: #374151;
+    
+    --color-text-primary: #F9FAFB;
+    --color-text-secondary: #D1D5DB;
+    --color-text-tertiary: #9CA3AF;
+  }
+} 

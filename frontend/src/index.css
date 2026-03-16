@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import './theme/css-variables.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: #0F2B3D; /* default text color */
+  }
+
+  ::selection {
+    background: #3AB9CE;
+    color: #ffffff;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F0F9FF;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #163F58;
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0F2B3D;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-primary px-6 py-3 rounded-lg font-semibold border-2 border-primary hover:bg-primary hover:text-white transition-all duration-300;
+  }
+  
+  .section-heading {
+    @apply text-4xl md:text-5xl font-semibold text-primary text-center mb-8;
+  }
+  
+  .section-subtitle {
+    @apply text-xl md:text-2xl text-secondary text-center max-w-4xl mx-auto leading-relaxed;
+  }
+}
+
+@layer utilities {
+  /* Video section animations */
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  
+  .animate-fade-in-right {
+    animation: fadeInRight 0.8s ease-out 0.2s both;
+  }
+  
+  .animate-fade-in-up-delayed-1 {
+    animation: fadeInUp 0.6s ease-out 0.4s both;
+  }
+  
+  .animate-fade-in-up-delayed-2 {
+    animation: fadeInUp 0.6s ease-out 0.6s both;
+  }
+  
+  .animate-fade-in-up-delayed-3 {
+    animation: fadeInUp 0.6s ease-out 0.8s both;
+  }
+  
+  .animate-fade-in-up-delayed-4 {
+    animation: fadeInUp 0.6s ease-out 1s both;
+  }
+  
+  .animate-float-slow {
+    animation: floatSlow 3s ease-in-out infinite;
+  }
+  
+  .animate-float-slow-delayed {
+    animation: floatSlow 3s ease-in-out infinite 1.5s;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulseSlow 4s ease-in-out infinite;
+  }
+  
+  /* Hero section animations */
+  .animate-scale-in {
+    animation: scaleIn 1s ease-out forwards;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-spin-slow {
+    animation: spinSlow 20s linear infinite;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
