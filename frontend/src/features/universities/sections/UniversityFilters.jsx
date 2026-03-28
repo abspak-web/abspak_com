@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import { universityCategories } from '../data/universityDetails'
-import logo from '../../../assets/imgs/logo.png'
+import logo from '../../../assets/imgs/website-icon.jpeg'
 
 export default function UniversityFilters({ activeFilter, onFilterChange, searchQuery, onSearchChange }) {
   const location = useLocation()

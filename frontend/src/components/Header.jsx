@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useLocation, Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import logo from '../assets/imgs/logo.png'
+import logo from '../assets/imgs/website-icon.jpeg'
 
 const navItems = [
   { to: '#uk-advantage', label: 'Study Destinations', sectionId: 'uk-advantage', hasDropdown: false, isPage: false },

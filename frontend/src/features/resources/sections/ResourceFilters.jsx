@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import { resourceCategories } from '../data/resources'
-import logo from '../../../assets/imgs/logo.png'
+import logo from '../../../assets/imgs/website-icon.jpeg'
 
 export default function ResourceFilters({ activeFilter, onFilterChange, searchQuery, onSearchChange }) {
   return (

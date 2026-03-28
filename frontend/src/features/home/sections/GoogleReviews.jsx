@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import googleReviews from '../data/googleReviews'
 import { ChevronRightIcon, ChevronLeftIcon, StarIcon } from '@heroicons/react/24/solid'
-import logo from '../../../assets/imgs/logo.png'
+import logo from '../../../assets/imgs/website-icon.jpeg'
 
 // Google Logo Component
 const GoogleLogo = () => (
