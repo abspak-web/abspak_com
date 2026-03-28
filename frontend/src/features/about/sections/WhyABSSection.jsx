@@ -1,6 +1,16 @@
 import { motion } from 'framer-motion'
 import { fadeInUp } from '../../../components/motionConfig'
 import { whyABS } from '../data/aboutContent'
+import { AcademicCapIcon, UserIcon, MagnifyingGlassIcon, UserGroupIcon, CheckBadgeIcon, BuildingLibraryIcon } from '@heroicons/react/24/outline'
+
+const iconMap = {
+  '🎓': <AcademicCapIcon className="w-12 h-12 text-primary" />,
+  '👤': <UserIcon className="w-12 h-12 text-primary" />,
+  '🔍': <MagnifyingGlassIcon className="w-12 h-12 text-primary" />,
+  '🤝': <UserGroupIcon className="w-12 h-12 text-primary" />,
+  '✅': <CheckBadgeIcon className="w-12 h-12 text-primary" />,
+  '🏛️': <BuildingLibraryIcon className="w-12 h-12 text-primary" />
+}
 
 export default function WhyABSSection() {
   return (
@@ -32,7 +42,7 @@ export default function WhyABSSection() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
             >
-              <div className="text-4xl mb-4">{item.icon}</div>
+              <div className="mb-4">{iconMap[item.icon] || <span className="text-4xl">{item.icon}</span>}</div>
               <h3 className="text-xl font-semibold text-slate-900 mb-2">{item.title}</h3>
               <p className="text-slate-600 leading-relaxed">{item.description}</p>
             </motion.div>
