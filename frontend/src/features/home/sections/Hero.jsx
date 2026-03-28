@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import image2 from '../../../assets/imgs/2.jpeg'
+import image2 from '../../../assets/imgs/slide-show.png'
 import image3 from '../../../assets/imgs/3.jpeg'
 import image4 from '../../../assets/imgs/hero-study-uk-1.png'
 import image5 from '../../../assets/imgs/hero-study-uk-2.png'
