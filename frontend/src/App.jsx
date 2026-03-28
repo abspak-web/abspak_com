@@ -9,6 +9,7 @@ import ResourcesPage from './pages/ResourcesPage'
 import ContactPage from './pages/ContactPage'
 import IELTSPage from './pages/IELTSPage'
 import BlogPage from './pages/BlogPage'
+import TeamPage from './pages/TeamPage'
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/ielts" element={<IELTSPage />} />
           <Route path="/blog" element={<BlogPage />} />
+          <Route path="/team" element={<TeamPage />} />
         </Routes>
       </Layout>
     </Router>

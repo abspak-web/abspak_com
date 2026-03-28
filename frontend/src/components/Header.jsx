@@ -7,7 +7,15 @@ const navItems = [
   { to: '#uk-advantage', label: 'Study Destinations', sectionId: 'uk-advantage', hasDropdown: false, isPage: false },
   { to: '#services', label: 'Our Services', sectionId: 'services', hasDropdown: false, isPage: false },
   { to: '/ielts', label: 'IELTS/PTE', sectionId: 'guidance', hasDropdown: false, isPage: true },
-  { to: '#highlights', label: 'About Us', sectionId: 'highlights', hasDropdown: false, isPage: false },
+  {
+    label: 'About',
+    hasDropdown: true,
+    isPage: false,
+    dropdownItems: [
+      { to: '/about', label: 'About Us', isPage: true },
+      { to: '/team', label: 'Team', isPage: true }
+    ]
+  },
   { to: '/blog', label: 'Blogs', sectionId: 'resources', hasDropdown: false, isPage: true },
   { to: '#contact', label: 'Contact Us', sectionId: 'contact', hasDropdown: false, isPage: false },
 ]
@@ -173,8 +181,32 @@ export default function Header() {
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center gap-1">
               {navItems.map((item) => {
-                const isActive = (item.isPage && location.pathname === item.to) ||
-                  (!item.isPage && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
+                const isActive = (item.isPage && item.to && location.pathname === item.to) ||
+                  (!item.isPage && item.to && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
+
+                if (item.hasDropdown) {
+                  return (
+                    <div key={item.label} className="relative group">
+                      <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium transition ${(item.dropdownItems.some(subItem => location.pathname === subItem.to)) ? 'text-primary' : 'text-slate-700 hover:text-primary'}`}>
+                        {item.label}
+                        <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg>
+                      </button>
+                      <div className="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                        <div className="py-2 flex flex-col">
+                          {item.dropdownItems.map((subItem) => (
+                            <Link
+                              key={subItem.to}
+                              to={subItem.to}
+                              className={`block px-4 py-2 text-sm font-medium transition ${location.pathname === subItem.to ? 'text-primary bg-slate-50' : 'text-slate-700 hover:text-primary hover:bg-slate-50'}`}
+                            >
+                              {subItem.label}
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  )
+                }
 
                 if (item.isPage) {
                   return (
@@ -243,8 +275,44 @@ export default function Header() {
                 className="lg:hidden pb-4 space-y-1"
               >
                 {navItems.map((item) => {
-                  const isActive = (item.isPage && location.pathname === item.to) ||
-                    (!item.isPage && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
+                  const isActive = (item.isPage && item.to && location.pathname === item.to) ||
+                    (!item.isPage && item.to && location.pathname === '/' && (activeSection === item.to || window.location.hash === item.to))
+
+                  if (item.hasDropdown) {
+                    const isDropdownActive = item.dropdownItems.some(subItem => location.pathname === subItem.to)
+                    return (
+                      <div key={item.label} className="flex flex-col">
+                        <button
+                          onClick={() => setOpenDropdown(openDropdown === item.label ? null : item.label)}
+                          className={`flex items-center justify-between px-4 py-2 rounded-lg transition ${isDropdownActive ? 'text-primary font-semibold' : 'text-slate-600 hover:bg-slate-100'}`}
+                        >
+                          {item.label}
+                          <svg className={`w-4 h-4 transition-transform ${openDropdown === item.label ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg>
+                        </button>
+                        <AnimatePresence>
+                          {openDropdown === item.label && (
+                            <motion.div
+                              initial={{ height: 0, opacity: 0 }}
+                              animate={{ height: 'auto', opacity: 1 }}
+                              exit={{ height: 0, opacity: 0 }}
+                              className="overflow-hidden flex flex-col pl-4 mt-1 space-y-1"
+                            >
+                              {item.dropdownItems.map((subItem) => (
+                                <Link
+                                  key={subItem.to}
+                                  to={subItem.to}
+                                  className={`flex items-center px-4 py-2 rounded-lg text-sm transition ${location.pathname === subItem.to ? 'bg-primary text-white font-semibold' : 'text-slate-600 hover:bg-slate-100'}`}
+                                  onClick={() => setIsMobileMenuOpen(false)}
+                                >
+                                  {subItem.label}
+                                </Link>
+                              ))}
+                            </motion.div>
+                          )}
+                        </AnimatePresence>
+                      </div>
+                    )
+                  }
 
                   if (item.isPage) {
                     return (
