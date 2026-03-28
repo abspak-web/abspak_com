@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import image2 from '../../../assets/imgs/slide-show.png'
 import image3 from '../../../assets/imgs/cover-09.jpeg'
-import image4 from '../../../assets/imgs/hero-study-uk-1.png'
+import image4 from '../../../assets/imgs/cover-10.png'
 import image5 from '../../../assets/imgs/hero-study-uk-2.png'
 
 // Hero slider images - only image 2 and 3
