@@ -38,8 +38,8 @@ export const contactChannels = [
 ]
 
 export const officeHours = {
-  weekdays: 'Monday – Friday: 9 AM – 6 PM PKT',
-  weekends: 'Saturday: 10 AM – 2 PM PKT',
+  weekdays: 'Monday - Friday: 8:00 AM - 7:00 PM',
+  weekends: 'Saturday: 11:00 AM - 4:00 PM',
   closed: 'Sunday: Closed',
   timezone: 'Pakistan Standard Time (PKT)',
 }
