@@ -170,8 +170,8 @@ export default function Footer() {
               </div>
               <div>
                 <p className="font-semibold text-white mb-1">Office Hours</p>
-                <p>Mon-Fri: 9 AM - 6 PM PKT</p>
-                <p>Sat: 10 AM - 2 PM PKT</p>
+                <p>Monday - Friday: 08:00 AM - 07:00 PM</p>
+                <p>Saturday: 11:00 AM - 04:00 PM</p>
               </div>
             </div>
           </motion.div>
