@@ -8,11 +8,11 @@ import member6Img from '../assets/imgs/team/member_6.png';
 export const teamData = [
   {
     id: 1,
-    name: "Fawad Kamal",
+    name: "Zafar Ali",
     role: "CEO (CHIEF EXECUTIVE OFFICER)",
-    image: fawadImg,
+    image: "/src/assets/imgs/team/zafar_ali.png", // User to replace with their uploaded image
     isCEO: true,
-    words: "Our mission is to empower students by bridging the gap between their aspirations and global opportunities. We believe in transparency, excellence, and personalized guidance for every student journey.",
+    words: "Welcome to ABS Pakistan. Our commitment is to provide unmatched support and guidance to students aiming for international education. We are here to turn your dreams into reality.",
   },
   {
     id: 2,
