@@ -29,11 +29,11 @@ const CEOCard = ({ ceo }) => (
     
     <div className="relative flex flex-col md:flex-row gap-12 items-center">
       <div className="w-64 md:w-80 shrink-0">
-        <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+        <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-50 flex items-center justify-center">
           <img 
             src={ceo.image} 
             alt={ceo.name} 
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain"
           />
         </div>
       </div>
@@ -74,7 +74,7 @@ export default function TeamPage() {
 
         {ceo && <CEOCard ceo={ceo} />}
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 justify-center max-w-5xl mx-auto">
           {staff.map(member => (
             <TeamCard key={member.id} member={member} />
           ))}
