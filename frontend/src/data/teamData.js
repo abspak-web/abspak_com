@@ -10,7 +10,7 @@ export const teamData = [
     id: 1,
     name: "Zafar Ali",
     role: "CEO (CHIEF EXECUTIVE OFFICER)",
-    image: "/src/assets/imgs/team/zafar_ali.png", // User to replace with their uploaded image
+    image: "/src/assets/imgs/team/zafar_ali.png",
     isCEO: true,
     words: "Welcome to ABS Pakistan. Our commitment is to provide unmatched support and guidance to students aiming for international education. We are here to turn your dreams into reality.",
   },
@@ -23,9 +23,9 @@ export const teamData = [
   },
   {
     id: 3,
-    name: "Muhammad Haneef",
+    name: "Muhammad Osama",
     role: "COO (CHIEF OPERATING OFFICER)",
-    image: haneefImg,
+    image: "/src/assets/imgs/team/muhammad_osama.png", // User to replace with uploaded image
     isCEO: false,
   },
   {
