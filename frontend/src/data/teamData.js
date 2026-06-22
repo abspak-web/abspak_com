@@ -23,9 +23,9 @@ export const teamData = [
   },
   {
     id: 3,
-    name: "Muhammad Osama",
+    name: "Muhammad Usama",
     role: "COO (CHIEF OPERATING OFFICER)",
-    image: "/src/assets/imgs/team/muhammad_osama.png", // User to replace with uploaded image
+    image: "/src/assets/imgs/team/muhammad_usama.png", // User to replace with uploaded image
     isCEO: false,
   },
   {
