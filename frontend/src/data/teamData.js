@@ -24,7 +24,7 @@ export const teamData = [
   {
     id: 3,
     name: "Muhammad Usama",
-    role: "COO (CHIEF OPERATING OFFICER)",
+    role: "Students' Counselor & IELTS Support Trainer",
     image: "/src/assets/imgs/team/muhammad_usama.png", // User to replace with uploaded image
     isCEO: false,
   },
