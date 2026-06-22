@@ -4,13 +4,15 @@ import haneefImg from '../assets/imgs/team/muhammad_haneef.png';
 import member4Img from '../assets/imgs/team/member_4.png';
 import member5Img from '../assets/imgs/team/member_5.png';
 import member6Img from '../assets/imgs/team/member_6.png';
+import zafarImg from '../assets/imgs/team/zafar_ali.png';
+import usamaImg from '../assets/imgs/team/muhammad_usama.png';
 
 export const teamData = [
   {
     id: 1,
     name: "Zafar Ali",
     role: "CEO (CHIEF EXECUTIVE OFFICER)",
-    image: "/src/assets/imgs/team/zafar_ali.png",
+    image: zafarImg,
     isCEO: true,
     words: "Welcome to ABS Pakistan. Our commitment is to provide unmatched support and guidance to students aiming for international education. We are here to turn your dreams into reality.",
   },
@@ -25,7 +27,7 @@ export const teamData = [
     id: 3,
     name: "Muhammad Usama",
     role: "Students' Counselor & IELTS Support Trainer",
-    image: "/src/assets/imgs/team/muhammad_usama.png", // User to replace with uploaded image
+    image: usamaImg,
     isCEO: false,
   },
   {
