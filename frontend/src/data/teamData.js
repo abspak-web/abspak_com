@@ -35,4 +35,25 @@ export const teamData = [
     image: member4Img,
     isCEO: false,
   },
+  {
+    id: 5,
+    name: "Zaid Khan",
+    role: "SENIOR COUNSELOR",
+    image: member5Img,
+    isCEO: false,
+  },
+  {
+    id: 6,
+    name: "Ayesha Malik",
+    role: "VISA SPECIALIST",
+    image: member6Img,
+    isCEO: false,
+  },
+  {
+    id: 7,
+    name: "Usman Ali",
+    role: "MARKETING HEAD",
+    image: member5Img, // Placeholder image
+    isCEO: false,
+  },
 ];
