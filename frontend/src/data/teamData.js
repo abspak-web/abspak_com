@@ -1,61 +1,60 @@
-import fawadImg from '../assets/imgs/team/fawad_kamal.png';
-import sultanImg from '../assets/imgs/team/sultan_farooq.png';
-import haneefImg from '../assets/imgs/team/muhammad_haneef.png';
-import member4Img from '../assets/imgs/team/member_4.png';
-import member5Img from '../assets/imgs/team/member_5.png';
-import member6Img from '../assets/imgs/team/member_6.png';
-import zafarImg from '../assets/imgs/team/zafar_ali.png';
-import usamaImg from '../assets/imgs/team/muhammad_usama.png';
+import zafarImg from '../assets/imgs/team/Zafarrrrr.jpeg';
+import muradImg from '../assets/imgs/team/Murad Ali.jpeg';
+import usamaImg from '../assets/imgs/team/Muhammad Usama.png';
+import hazirImg from '../assets/imgs/team/Hazir Ali.png';
+import sabauonImg from '../assets/imgs/team/Sabauon  Hilal.jpeg';
+import mehranImg from '../assets/imgs/team/Mehran.jpeg';
+import umarImg from '../assets/imgs/team/Muhammad Umar.png';
 
 export const teamData = [
   {
     id: 1,
     name: "Zafar Ali",
-    role: "CEO (CHIEF EXECUTIVE OFFICER)",
+    role: "CEO/Director",
     image: zafarImg,
     isCEO: true,
-    words: "Welcome to ABS Pakistan. Our commitment is to provide unmatched support and guidance to students aiming for international education. We are here to turn your dreams into reality.",
+    words: "As the CEO of ABS Education Consultants and English Academy, I warmly welcome you to our website. At ABS, we are dedicated to helping students achieve their educational goals through professional education consultancy and high-quality English language and IELTS preparation. We provide honest guidance for university admissions, course selection, student visa applications, and career planning, while also helping students improve their English skills with confidence. We believe every student has the potential to succeed, and our experienced team is committed to offering reliable advice, personal support, and excellent service at every step of the journey. Your success is our greatest achievement, and we look forward to helping you build a brighter future through quality education and trusted guidance.",
   },
   {
     id: 2,
-    name: "Sultan Farooq",
-    role: "CTO (CHIEF TECHNICAL OFFICER)",
-    image: sultanImg,
+    name: "Murad Ali",
+    role: "Academic Manager",
+    image: muradImg,
     isCEO: false,
   },
   {
     id: 3,
     name: "Muhammad Usama",
-    role: "Students' Counselor & IELTS Support Trainer",
+    role: "Students' Counselor and IELTS Support Trainer",
     image: usamaImg,
     isCEO: false,
   },
   {
     id: 4,
-    name: "Sarah Ahmed",
-    role: "HEAD OF ADMISSIONS",
-    image: member4Img,
+    name: "Hazir Ali",
+    role: "IELTS Trainer",
+    image: hazirImg,
     isCEO: false,
   },
   {
     id: 5,
-    name: "Zaid Khan",
-    role: "SENIOR COUNSELOR",
-    image: member5Img,
+    name: "Sabauon Hilal",
+    role: "IELTS Trainer",
+    image: sabauonImg,
     isCEO: false,
   },
   {
     id: 6,
-    name: "Ayesha Malik",
-    role: "VISA SPECIALIST",
-    image: member6Img,
+    name: "Mehran",
+    role: "Student Counselor",
+    image: mehranImg,
     isCEO: false,
   },
   {
     id: 7,
-    name: "Usman Ali",
-    role: "MARKETING HEAD",
-    image: member5Img, // Placeholder image
+    name: "Muhammad Umar",
+    role: "Student Counselor",
+    image: umarImg,
     isCEO: false,
   },
 ];
