@@ -7,7 +7,7 @@ const TeamCard = ({ member }) => (
       <img 
         src={member.image} 
         alt={member.name} 
-        className="h-full w-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+        className="h-full w-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500"
       />
     </div>
     
