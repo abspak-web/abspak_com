@@ -52,12 +52,12 @@ export default function HomeHero() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.5 }}
-          className="relative w-full aspect-[4/3] md:aspect-[16/9] lg:aspect-[21/9]"
+          className="relative w-full h-[35vh] sm:h-[50vh] md:h-[70vh] lg:h-[85vh] bg-slate-100 flex items-center justify-center"
         >
           <img
             src={heroImages[currentSlide]}
             alt="Study abroad opportunities"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain md:object-cover"
           />
         </motion.div>
       </AnimatePresence>
