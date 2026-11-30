@@ -21,9 +21,9 @@ const navItems = [
 ]
 
 const socialLinks = [
-  { name: 'Facebook', href: 'https://www.facebook.com/ZafarAli00' },
-  { name: 'Instagram', href: 'https://www.instagram.com/imzafarr?igsh=MWg5ZXBzdnc1ZmZvNg==' },
-  { name: 'TikTok', href: 'https://www.tiktok.com/@zafarielts?_r=1&_t=ZS-91uUbxb8GK8' },
+  { name: 'Facebook', href: 'https://www.facebook.com/p/ABS-English-Academy-100083474193781/' },
+  { name: 'Instagram', href: 'https://www.instagram.com/p/DdTcTUYCkBU/' },
+  { name: 'TikTok', href: 'https://www.tiktok.com/@absielts?_r=1&_t=ZS-99v68pxRLcK' },
 ]
 
 export default function Header() {

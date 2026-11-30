@@ -13,6 +13,7 @@ export const teamData = [
     role: "CEO/Director",
     image: zafarImg,
     isCEO: true,
+    instagram: "https://www.instagram.com/zafaraliabs?stkn=MXNzdmc4aGh0ZHJ0Ng==",
     words: "As the CEO of ABS Education Consultants and English Academy, I warmly welcome you to our website. At ABS, we are dedicated to helping students achieve their educational goals through professional education consultancy and high-quality English language and IELTS preparation. We provide honest guidance for university admissions, course selection, student visa applications, and career planning, while also helping students improve their English skills with confidence. We believe every student has the potential to succeed, and our experienced team is committed to offering reliable advice, personal support, and excellent service at every step of the journey. Your success is our greatest achievement, and we look forward to helping you build a brighter future through quality education and trusted guidance.",
   },
   {
